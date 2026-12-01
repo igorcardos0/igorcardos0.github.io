@@ -32,6 +32,7 @@ export const ui = {
     featured: "Projetos em destaque",
     seeAll: "Ver todos",
     short: {
+      abajur: "App desktop que mostra ao vivo um time de 41 agentes do Claude Code trabalhando num escritório em pixel art.",
       lusa: "Ecossistema de doações: app iOS e Android, API e painel com checkout próprio.",
       icharity: "Plataforma de doações via Pix, onde 100% vai direto para a ONG.",
       bitenglish: "App gamificado para aprendizado de inglês (PWA).",
@@ -88,6 +89,7 @@ export const ui = {
     featured: "Featured projects",
     seeAll: "See all",
     short: {
+      abajur: "Desktop app that shows a team of 41 Claude Code agents working live in a pixel-art office.",
       lusa: "Donation ecosystem: iOS and Android app, API and dashboard with its own checkout.",
       icharity: "Pix donation platform where 100% goes straight to the NGO.",
       bitenglish: "Gamified app for learning English (PWA).",
