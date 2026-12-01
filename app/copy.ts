@@ -43,7 +43,7 @@ export const text = {
 
     aboutIndex: "SOBRE MIM",
     aboutTitle: ["Mais do que código,", "engenharia de verdade."],
-    aboutLead: [["Sou ", false], ["Igor de Souza Cardoso", true], [", engenheiro de software full stack na ", false], ["LUSA Brasil", true], [". Projeto e desenvolvo os sistemas do setor animal: APIs, pagamentos com gateway próprio, apps e agentes de IA.", false]] as [string, boolean][],
+    aboutLead: [["Sou ", false], ["Igor de Souza Cardoso", true], [", engenheiro de software full stack, ex-", false], ["LUSA Brasil", true], [". Projetei e desenvolvi os sistemas do setor animal: APIs, pagamentos com gateway próprio, apps e agentes de IA.", false]] as [string, boolean][],
     aboutBody: "Gosto dos problemas difíceis de sistema: modelagem de dados, integrações, filas, consistência de pagamentos e arquiteturas de IA que funcionam em produção, não só em demo.",
     values: [
       { icon: "layers", title: "Arquitetura", text: "Domínios, contratos e decisões técnicas." },
@@ -141,7 +141,7 @@ export const text = {
 
     aboutIndex: "ABOUT ME",
     aboutTitle: ["More than code,", "real engineering."],
-    aboutLead: [["I'm ", false], ["Igor de Souza Cardoso", true], [", a full stack software engineer at ", false], ["LUSA Brasil", true], [". I design and build the animal sector's systems: APIs, payments with our own gateway, apps and AI agents.", false]] as [string, boolean][],
+    aboutLead: [["I'm ", false], ["Igor de Souza Cardoso", true], [", a full stack software engineer, formerly at ", false], ["LUSA Brasil", true], [". I designed and built the animal sector's systems: APIs, payments with our own gateway, apps and AI agents.", false]] as [string, boolean][],
     aboutBody: "I enjoy the hard system problems: data modeling, integrations, queues, payment consistency and AI architectures that work in production, not just in a demo.",
     values: [
       { icon: "layers", title: "Architecture", text: "Domains, contracts and technical decisions." },

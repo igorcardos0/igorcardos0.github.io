@@ -81,7 +81,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     image: `${siteUrl}/images/igor.webp`,
     jobTitle: "Engenheiro de Software Full Stack",
     description,
-    worksFor: { "@type": "Organization", name: "LUSA Brasil", url: "https://lusabrasil.com" },
     alumniOf: [
       { "@type": "CollegeOrUniversity", name: "UniMAX — Centro Universitário Max Planck" },
       { "@type": "EducationalOrganization", name: "Trybe" },

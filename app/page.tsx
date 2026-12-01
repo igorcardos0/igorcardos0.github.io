@@ -93,6 +93,7 @@ export default function Home() {
   const touchStart = useRef<{ x: number; y: number } | null>(null);
   const isEn = language === "en";
   const u = ui[language];
+  const waLink = `${LINKS.whatsapp}?text=${encodeURIComponent(u.waMessage)}`;
   const t = text[language];
   const total = u.nav.length;
 
@@ -343,6 +344,7 @@ export default function Home() {
                   <div className="actions">
                     <button type="button" className="btn btn-dark" onClick={() => go(2)}>{u.seeProjects} <ArrowRight size={17} /></button>
                     <button type="button" className="btn btn-light" onClick={() => go(5)}><MessageCircle size={17} /> {u.talk}</button>
+                    <a className="btn btn-otw" href={waLink} target="_blank" rel="noreferrer noopener"><i aria-hidden="true" /> {u.openToWork}</a>
                   </div>
                 </div>
                 <div className="hero-photo">
@@ -471,6 +473,10 @@ export default function Home() {
             <div className="slide-inner">
               <p className="kicker">04 · {u.nav[3].label}</p>
               <h2 className="page-title">{u.expPage}</h2>
+              <div className="otw-card">
+                <div><strong><i aria-hidden="true" /> {u.expOpenTitle}</strong><p>{u.expOpenText}</p></div>
+                <a className="btn btn-otw" href={waLink} target="_blank" rel="noreferrer noopener"><MessageCircle size={17} /> {u.openToWork}</a>
+              </div>
               <ol className="jobs">
                 {experience[language].map((job) => (
                   <li key={`${job.company}-${job.start}`}>
