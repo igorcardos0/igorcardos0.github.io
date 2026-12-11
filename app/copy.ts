@@ -229,7 +229,7 @@ export const text = {
   },
 } as const;
 
-export type CardVisual = "abajur" | "lusa" | "icharity" | "hub" | "bitenglish";
+export type CardVisual = "abajur" | "lusa" | "icharity" | "hub" | "bitenglish" | "harbor";
 
 export const projectCards: Record<Language, { id: CardVisual; badge: string; points: string[]; cta: string; filters: string[] }[]> = {
   pt: [
@@ -238,6 +238,7 @@ export const projectCards: Record<Language, { id: CardVisual; badge: string; poi
     { id: "icharity", badge: "LUSA BRASIL", points: ["100% para a ONG", "Conciliação automática", "~400 testes"], cta: "Ver estudo de caso", filters: ["lusa", "sistemas"] },
     { id: "hub", badge: "PROJETO PRÓPRIO", points: ["Lista de leads pontuados em minutos", "Abre com dois cliques", "Proposta escrita com IA"], cta: "Ver estudo de caso", filters: ["proprios", "ia", "sistemas"] },
     { id: "bitenglish", badge: "PROJETO PRÓPRIO", points: ["12 mini-jogos em pixel art", "~600 palavras do A1 ao B1", "Ranking de alunos e turmas"], cta: "Ver estudo de caso", filters: ["proprios", "sistemas", "web"] },
+    { id: "harbor", badge: "PROJETO PRÓPRIO", points: ["~2.400 msg/s", "500 clientes WebSocket", "Alertas CPA/TCPA"], cta: "Ver estudo de caso", filters: ["proprios", "sistemas", "web"] },
   ],
   en: [
     { id: "abajur", badge: "PERSONAL PROJECT", points: ["~144 fps", "Thousands of tests", "Windows installer"], cta: "View case study", filters: ["proprios", "ia", "sistemas", "web"] },
@@ -245,5 +246,6 @@ export const projectCards: Record<Language, { id: CardVisual; badge: string; poi
     { id: "icharity", badge: "LUSA BRASIL", points: ["100% to the NGO", "Automatic reconciliation", "~400 tests"], cta: "View case study", filters: ["lusa", "sistemas"] },
     { id: "hub", badge: "PERSONAL PROJECT", points: ["Scored lead list in minutes", "Opens with two clicks", "AI-written proposals"], cta: "View case study", filters: ["proprios", "ia", "sistemas"] },
     { id: "bitenglish", badge: "PERSONAL PROJECT", points: ["12 pixel art mini-games", "~600 words from A1 to B1", "Student and class rankings"], cta: "View case study", filters: ["proprios", "sistemas", "web"] },
+    { id: "harbor", badge: "PERSONAL PROJECT", points: ["~2,400 msg/s", "500 WebSocket clients", "CPA/TCPA alerts"], cta: "View case study", filters: ["proprios", "sistemas", "web"] },
   ],
 };
