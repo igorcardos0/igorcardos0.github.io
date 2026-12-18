@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T16:26:14.655Z",
+  "generatedAt": "2026-12-18T16:29:25.603Z",
   "source": "api",
   "login": "igorcardos0",
   "jenkins": {
@@ -249,7 +249,7 @@
     ]
   },
   "activity": {
-    "totalLastYear": 1988,
+    "totalLastYear": 1989,
     "calendar": [
       {
         "date": "2025-12-14",
@@ -2098,11 +2098,25 @@
       },
       {
         "date": "2026-12-18",
-        "count": 10,
+        "count": 11,
         "level": 1
       }
     ],
     "commits": [
+      {
+        "repo": "igorcardos0/igorcardos0.github.io",
+        "sha": "2328a04",
+        "message": "Mobile review: tap targets, nav follows the active section, heatmap starts at recent weeks, stacked degree row; equal-width language cards",
+        "url": "https://github.com/igorcardos0/igorcardos0.github.io/commit/2328a0433a2af48c50c8192fdd5e3a55f3d2364f",
+        "date": "2026-12-18T16:28:57.000Z"
+      },
+      {
+        "repo": "igorcardos0/igorcardos0.github.io",
+        "sha": "c1e40ec",
+        "message": "CEFR level legend in the languages section; LUSA end date Dec 2026",
+        "url": "https://github.com/igorcardos0/igorcardos0.github.io/commit/c1e40ec8dcf2b07f652563c234ec09a8a3569c16",
+        "date": "2026-12-18T16:25:52.000Z"
+      },
       {
         "repo": "igorcardos0/igorcardos0.github.io",
         "sha": "cb3c6b3",
@@ -2298,20 +2312,6 @@
         "message": "fix(web): fly to a located vessel once, not every time the map is shown again",
         "url": "https://github.com/igorcardos0/harbor-vts/commit/73ac9355dfc5da4e3d624d69279521a655292515",
         "date": "2026-12-09T21:11:55.000Z"
-      },
-      {
-        "repo": "igorcardos0/harbor-vts",
-        "sha": "cde200b",
-        "message": "docs: tidy the performance intro",
-        "url": "https://github.com/igorcardos0/harbor-vts/commit/cde200b1d0f420b85b99e453bdbddf5ffcd90e6b",
-        "date": "2026-12-09T20:43:54.000Z"
-      },
-      {
-        "repo": "igorcardos0/harbor-vts",
-        "sha": "0899214",
-        "message": "test(perf): add k6 websocket load test and record the results",
-        "url": "https://github.com/igorcardos0/harbor-vts/commit/08992148c9937c833944f1ff33c2ba6662c4a050",
-        "date": "2026-12-09T20:43:50.000Z"
       }
     ]
   }
