@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T16:20:22.317Z",
+  "generatedAt": "2026-12-18T16:22:03.557Z",
   "source": "api",
   "login": "igorcardos0",
   "jenkins": {
@@ -249,7 +249,7 @@
     ]
   },
   "activity": {
-    "totalLastYear": 1986,
+    "totalLastYear": 1987,
     "calendar": [
       {
         "date": "2025-12-14",
@@ -2098,11 +2098,25 @@
       },
       {
         "date": "2026-12-18",
-        "count": 8,
+        "count": 9,
         "level": 1
       }
     ],
     "commits": [
+      {
+        "repo": "igorcardos0/igorcardos0.github.io",
+        "sha": "cb3c6b3",
+        "message": "Orange border on card hover",
+        "url": "https://github.com/igorcardos0/igorcardos0.github.io/commit/cb3c6b30d271b4e37f59e036cb97f1cdba36be11",
+        "date": "2026-12-18T16:21:35.000Z"
+      },
+      {
+        "repo": "igorcardos0/igorcardos0.github.io",
+        "sha": "6c31091",
+        "message": "Portfolio v2: Astro rebuild with PT/EN versions",
+        "url": "https://github.com/igorcardos0/igorcardos0.github.io/commit/6c310916f66283393f002abb858d4c18785815fe",
+        "date": "2026-12-18T16:19:19.000Z"
+      },
       {
         "repo": "jenkins-infra/repository-permissions-updater",
         "sha": "15a1b3c",
@@ -2137,6 +2151,13 @@
         "message": "Add an integration test that deploys on the controller and on an agent (#183)",
         "url": "https://github.com/jenkinsci/artifactdeployer-plugin/commit/4e077f084dbab640baa5009088686f0d5294d58c",
         "date": "2026-12-17T04:02:59.000Z"
+      },
+      {
+        "repo": "igorcardos0/igorcardos0.github.io",
+        "sha": "ee427c4",
+        "message": "chore: retrigger the Pages deploy",
+        "url": "https://github.com/igorcardos0/igorcardos0.github.io/commit/ee427c47b0213802a095f751262a4528c3e61705",
+        "date": "2026-12-11T00:38:14.000Z"
       },
       {
         "repo": "igorcardos0/igorcardos0.github.io",
@@ -2291,27 +2312,6 @@
         "message": "test(perf): add k6 websocket load test and record the results",
         "url": "https://github.com/igorcardos0/harbor-vts/commit/08992148c9937c833944f1ff33c2ba6662c4a050",
         "date": "2026-12-09T20:43:50.000Z"
-      },
-      {
-        "repo": "igorcardos0/harbor-vts",
-        "sha": "c3fa9ef",
-        "message": "perf(api): push only opened and closed alerts over the websocket",
-        "url": "https://github.com/igorcardos0/harbor-vts/commit/c3fa9effa73279fdf9b19cc03acf76a3faa94082",
-        "date": "2026-12-09T20:41:55.000Z"
-      },
-      {
-        "repo": "igorcardos0/harbor-vts",
-        "sha": "8d1a7a4",
-        "message": "test(web): add Playwright end-to-end suite against the real stack",
-        "url": "https://github.com/igorcardos0/harbor-vts/commit/8d1a7a414ebf01fe8c09d96776bc0dc7dec84989",
-        "date": "2026-12-09T20:35:54.000Z"
-      },
-      {
-        "repo": "igorcardos0/harbor-vts",
-        "sha": "63100b5",
-        "message": "fix(web): accept 204 No Content responses so deleting a zone updates the list",
-        "url": "https://github.com/igorcardos0/harbor-vts/commit/63100b5dce77c4605f644b6a9e8c0898b46627c9",
-        "date": "2026-12-09T20:35:37.000Z"
       }
     ]
   }
