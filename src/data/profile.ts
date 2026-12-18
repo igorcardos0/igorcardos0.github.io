@@ -34,9 +34,9 @@ export const experience: Experience[] = [
   {
     role: 'Engenheiro de Software Full Stack (Mid-level)',
     company: 'LUSA Brasil',
-    period: 'jul/2026 – nov/2026',
+    period: 'jul/2026 – dez/2026',
     start: '2026-07',
-    end: '2026-11',
+    end: '2026-12',
     summary: 'Pagamentos, tracking e apps para as campanhas de doação de duas ONGs, numa operação de cerca de R$ 20 milhões por mês.',
     groups: [
       {

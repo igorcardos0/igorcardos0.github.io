@@ -439,7 +439,16 @@ body:has(dialog[open]) { overflow: hidden; }
 }
 .cefr li.done { border-top-color: var(--accent); color: var(--ink); }
 .cefr li.next { border-top-color: color-mix(in srgb, var(--accent) 35%, transparent); color: var(--ink-2); }
-.lang-schools { margin-top: 10px; font-size: 15px; color: var(--ink-2); }
+.cefr-title { margin: 18px 0 8px; }
+.cefr-legend { margin: 0; display: grid; gap: 2px; }
+.cefr-legend > div { padding: 8px 10px; border-left: 2px solid var(--line); border-radius: 0 4px 4px 0; }
+.cefr-legend > div.current { border-left-color: var(--accent); background: color-mix(in srgb, var(--accent) 9%, transparent); }
+.cefr-legend > div.next { border-left-color: color-mix(in srgb, var(--accent) 40%, transparent); }
+.cefr-legend dt { font-weight: 600; font-size: 15px; color: var(--ink); display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.cefr-legend .code { font: 600 12px var(--mono); color: var(--accent-text); min-width: 22px; }
+.cefr-legend .tag { font: 500 10px/1 var(--mono); text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent-text); border: 1px solid currentColor; border-radius: 3px; padding: 3px 5px; }
+.cefr-legend dd { margin: 2px 0 0 30px; font-size: 14px; color: var(--ink-2); }
+.lang-schools { margin-top: 14px; font-size: 15px; color: var(--ink-2); }
 .lang-schools .cert-label { display: block; margin: 0 0 4px; }
 
 /* ---------- Contact ---------- */

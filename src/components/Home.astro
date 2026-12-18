@@ -186,6 +186,19 @@ const CEFR = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
                     <ol class="cefr" aria-label={t.cefrLabel(l.cefr, l.next!)}>
                       {CEFR.map((c, i) => <li class:list={{ done: i <= CEFR.indexOf(l.cefr!), next: c === l.next }}>{c}</li>)}
                     </ol>
+                    <p class="cert-label cefr-title">{t.cefrLegendTitle}</p>
+                    <dl class="cefr-legend">
+                      {CEFR.map((c) => (
+                        <div class:list={{ current: c === l.cefr, next: c === l.next }}>
+                          <dt>
+                            <span class="code">{c}</span> {t.cefrLegend[c][0]}
+                            {c === l.cefr && <span class="tag">{t.current}</span>}
+                            {c === l.next && <span class="tag">{t.nextLevel}</span>}
+                          </dt>
+                          <dd>{t.cefrLegend[c][1]}</dd>
+                        </div>
+                      ))}
+                    </dl>
                     {l.schools && <p class="lang-schools"><span class="cert-label">{t.studying}</span>{l.schools.join(' · ')}</p>}
                   </>
                 ) : (

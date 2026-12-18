@@ -12,7 +12,7 @@ export const person = {
 };
 
 const periods = {
-  'jul/2026 – nov/2026': 'Jul 2026 – Nov 2026',
+  'jul/2026 – dez/2026': 'Jul 2026 – Dec 2026',
   'set/2025 – jun/2026': 'Sep 2025 – Jun 2026',
   'nov/2024 – set/2025': 'Nov 2024 – Sep 2025',
   'jan/2024 – ago/2024': 'Jan 2024 – Aug 2024',
