@@ -104,6 +104,10 @@ ul, ol { margin: 0; padding: 0; }
   .nav-brand { padding-bottom: 6px; }
   .nav ul { margin-left: -10px; width: calc(100% + 20px); padding-bottom: 6px; order: 2; }
   .lang-switch { margin: 0 0 6px auto; order: 1; }
+  /* Finger-sized tap targets. */
+  .nav li a { padding: 12px 12px; }
+  .lang-switch span { padding: 10px 12px; }
+  .nav-brand { padding-top: 6px; }
 }
 
 /* ---------- Sections ---------- */
@@ -428,7 +432,6 @@ body:has(dialog[open]) { overflow: hidden; }
 /* Stacked and centered: the short Portuguese card on top, English below. */
 .langs { list-style: none; display: flex; flex-direction: column; align-items: center; gap: 16px; }
 .langs .lang { width: min(100%, 600px); }
-.langs .lang.native { width: min(100%, 380px); }
 .lang { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px; display: flex; flex-direction: column; gap: 4px; }
 .lang h4 { font: 600 20px/1.2 var(--serif); margin: 0; }
 .lang-level { font: 600 13px var(--mono); color: var(--accent-text); white-space: nowrap; }
@@ -465,4 +468,14 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 @media (prefers-reduced-motion: no-preference) {
   .js .reveal { opacity: 0; transform: translateY(12px); transition: opacity 0.5s ease, transform 0.5s ease; }
   .js .reveal.in { opacity: 1; transform: none; }
+}
+
+/* ---------- Small phones (kept last so it wins over the base rules) ---------- */
+@media (max-width: 520px) {
+  .lang, .cert { padding: 20px 18px; }
+  .cefr-legend dd { margin-left: 0; }
+  .edu li { grid-template-columns: 1fr; }
+  .edu .date { order: -1; }
+  .feed .sub a { padding: 6px 0; display: inline-block; }
+  .cert-link a { padding: 8px 0; }
 }

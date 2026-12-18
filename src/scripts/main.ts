@@ -232,6 +232,12 @@ function scrollSpy() {
       for (const e of entries) {
         if (!e.isIntersecting) continue;
         links.forEach((a) => a.setAttribute('aria-current', String(a.dataset.spy === e.target.id)));
+        // On narrow screens the nav scrolls sideways: keep the active link visible.
+        const active = links.find((a) => a.dataset.spy === e.target.id);
+        const bar = active?.closest('ul');
+        if (active && bar && bar.scrollWidth > bar.clientWidth) {
+          bar.scrollTo({ left: active.offsetLeft - (bar.clientWidth - active.offsetWidth) / 2, behavior: reducedMotion() ? 'auto' : 'smooth' });
+        }
       }
     },
     { rootMargin: '-45% 0px -50% 0px' },
@@ -252,7 +258,13 @@ function reveal() {
   els.forEach((e) => io.observe(e));
 }
 
+// On small screens the contribution map scrolls: start at the most recent weeks.
+function heatmapToEnd() {
+  $$<HTMLElement>('.heatmap-wrap').forEach((w) => (w.scrollLeft = w.scrollWidth));
+}
+
 export function initPage() {
+  heatmapToEnd();
   reveal();
   langSwitch();
   carousel();
