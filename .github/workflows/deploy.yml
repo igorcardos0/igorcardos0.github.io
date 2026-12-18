@@ -1,55 +1,71 @@
-name: Deploy portfolio to GitHub Pages
+name: Build and deploy
 
+# Rebuilds the site on every push and every 30 minutes, so the Jenkins feed stays current.
+# The GitHub data is fetched at build time with a read-only token; the browser never calls the API.
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: '*/30 * * * *'
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write   # commit public/data/github.json when the activity changes
   pages: write
   id-token: write
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
-    env:
-      NEXT_PUBLIC_EMAILJS_SERVICE_ID: ${{ secrets.NEXT_PUBLIC_EMAILJS_SERVICE_ID }}
-      NEXT_PUBLIC_EMAILJS_TEMPLATE_ID: ${{ secrets.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID }}
-      NEXT_PUBLIC_EMAILJS_PUBLIC_KEY: ${{ secrets.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY }}
-      NEXT_PUBLIC_EMAILJS_TO_EMAIL: ${{ secrets.NEXT_PUBLIC_EMAILJS_TO_EMAIL }}
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
           cache: npm
 
-      - name: Install dependencies
-        run: npm ci
+      - run: npm ci
 
-      - name: Build static site
-        run: npm run build
+      - name: Fetch GitHub activity
+        # On failure the script keeps the last good JSON (or the seed); the build goes on.
+        continue-on-error: true
+        env:
+          # Optional fine-grained PAT with public read access; falls back to the workflow token.
+          GITHUB_TOKEN: ${{ secrets.GH_READ_TOKEN || secrets.GITHUB_TOKEN }}
+        run: node scripts/fetch-github.mjs
 
-      - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
+      - run: npm test
+
+      - run: npm run build
+
+      - name: Commit the activity data when it changed
+        if: github.ref == 'refs/heads/main'
+        run: |
+          if git diff --quiet -I '"generatedAt"' -- public/data/github.json; then
+            echo "No activity change"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/github.json
+          git commit -m "chore(data): update GitHub activity [skip ci]"
+          git push
+
+      - uses: actions/upload-pages-artifact@v3
         with:
-          path: ./out
+          path: ./dist
 
   deploy:
+    needs: build
+    runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
-    needs: build
     steps:
-      - name: Deploy to GitHub Pages
-        id: deployment
+      - id: deployment
         uses: actions/deploy-pages@v4

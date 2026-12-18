@@ -1,0 +1,2318 @@
+{
+  "generatedAt": "2026-12-18T14:26:45.333Z",
+  "source": "api",
+  "login": "igorcardos0",
+  "jenkins": {
+    "repos": [
+      "artifactdeployer-plugin"
+    ],
+    "counts": {
+      "last30": {
+        "prsOpened": 5,
+        "prsMerged": 4,
+        "issuesClosed": 7,
+        "reviews": 0
+      },
+      "total": {
+        "prsOpened": 5,
+        "prsMerged": 4,
+        "issuesClosed": 7,
+        "reviews": 0
+      }
+    },
+    "items": [
+      {
+        "type": "issue",
+        "repo": "artifactdeployer-plugin",
+        "number": 196,
+        "title": "Publish the first CD release once release credentials are provisioned",
+        "state": "closed",
+        "url": "https://github.com/jenkinsci/artifactdeployer-plugin/issues/196",
+        "createdAt": "2026-12-18T07:53:35.000Z",
+        "closedAt": "2026-12-18T10:36:54.000Z",
+        "mergedAt": null,
+        "resolutionMs": 9799000,
+        "labels": [
+          "chore"
+        ],
+        "role": "participant"
+      },
+      {
+        "type": "issue",
+        "repo": "artifactdeployer-plugin",
+        "number": 194,
+        "title": "Share the remote artifact deletion loop between builder and publisher",
+        "state": "closed",
+        "url": "https://github.com/jenkinsci/artifactdeployer-plugin/issues/194",
+        "createdAt": "2026-12-18T04:23:28.000Z",
+        "closedAt": "2026-12-18T10:07:21.000Z",
+        "mergedAt": null,
+        "resolutionMs": 20633000,
+        "labels": [
+          "task",
+          "backlog"
+        ],
+        "role": "assignee"
+      },
+      {
+        "type": "pr",
+        "repo": "artifactdeployer-plugin",
+        "number": 197,
+        "title": "Share the remote artifact deletion between the build step and the post-build action",
+        "state": "merged",
+        "url": "https://github.com/jenkinsci/artifactdeployer-plugin/pull/197",
+        "createdAt": "2026-12-18T09:28:20.000Z",
+        "closedAt": "2026-12-18T10:07:20.000Z",
+        "mergedAt": "2026-12-18T10:07:19.000Z",
+        "resolutionMs": 2339000,
+        "labels": [
+          "chore"
+        ],
+        "role": "author"
+      },
+      {
+        "type": "pr",
+        "repo": "artifactdeployer-plugin",
+        "number": 198,
+        "title": "Record what a failed deployment already copied, to delete it with the build",
+        "state": "open",
+        "url": "https://github.com/jenkinsci/artifactdeployer-plugin/pull/198",
+        "createdAt": "2026-12-18T09:32:34.000Z",
+        "closedAt": null,
+        "mergedAt": null,
+        "resolutionMs": null,
+        "labels": [
+          "bug"
+        ],
+        "role": "author"
+      },
+      {
+        "type": "issue",
+        "repo": "artifactdeployer-plugin",
+        "number": 192,
+        "title": "Update ReadMe (docs)",
+        "state": "closed",
+        "url": "https://github.com/jenkinsci/artifactdeployer-plugin/issues/192",
+        "createdAt": "2026-12-18T02:57:40.000Z",
+        "closedAt": "2026-12-18T05:28:33.000Z",
+        "mergedAt": null,
+        "resolutionMs": 9053000,
+        "labels": [
+          "documentation",
+          "good first issue"
+        ],
+        "role": "participant"
+      },
+      {
+        "type": "issue",
+        "repo": "artifactdeployer-plugin",
+        "number": 193,
+        "title": "Clean up remote files copied by a deployment that failed partway",
+        "state": "open",
+        "url": "https://github.com/jenkinsci/artifactdeployer-plugin/issues/193",
+        "createdAt": "2026-12-18T04:23:24.000Z",
+        "closedAt": null,
+        "mergedAt": null,
+        "resolutionMs": null,
+        "labels": [
+          "bug",
+          "backlog"
+        ],
+        "role": "assignee"
+      },
+      {
+        "type": "issue",
+        "repo": "artifactdeployer-plugin",
+        "number": 157,
+        "title": "[JENKINS-26109] Artifact Deployer doesn't delete artifacts when used in combination with Flexible Publisher",
+        "state": "closed",
+        "url": "https://github.com/jenkinsci/artifactdeployer-plugin/issues/157",
+        "createdAt": "2014-12-17T02:28:37.000Z",
+        "closedAt": "2026-12-18T03:47:16.000Z",
+        "mergedAt": null,
+        "resolutionMs": 378782319000,
+        "labels": [
+          "imported-jira-issue",
+          "component:artifactdeployer-plugin",
+          "priority:major",
+          "resolution:unresolved"
+        ],
+        "role": "assignee"
+      },
+      {
+        "type": "pr",
+        "repo": "artifactdeployer-plugin",
+        "number": 191,
+        "title": "Delete the remote artifacts of a build even when the deployment is wrapped",
+        "state": "merged",
+        "url": "https://github.com/jenkinsci/artifactdeployer-plugin/pull/191",
+        "createdAt": "2026-12-18T02:41:10.000Z",
+        "closedAt": "2026-12-18T03:47:15.000Z",
+        "mergedAt": "2026-12-18T03:47:15.000Z",
+        "resolutionMs": 3965000,
+        "labels": [
+          "bug"
+        ],
+        "role": "author"
+      },
+      {
+        "type": "issue",
+        "repo": "artifactdeployer-plugin",
+        "number": 169,
+        "title": "[JENKINS-37349] ArtifactDeployer Delete remote artifacts when the build is deleted doesn't delete empty folders and folders with ignored files",
+        "state": "closed",
+        "url": "https://github.com/jenkinsci/artifactdeployer-plugin/issues/169",
+        "createdAt": "2016-08-11T15:10:45.000Z",
+        "closedAt": "2026-12-18T01:40:38.000Z",
+        "mergedAt": null,
+        "resolutionMs": 326629793000,
+        "labels": [
+          "imported-jira-issue",
+          "component:artifactdeployer-plugin",
+          "priority:major",
+          "resolution:unresolved"
+        ],
+        "role": "assignee"
+      },
+      {
+        "type": "pr",
+        "repo": "artifactdeployer-plugin",
+        "number": 190,
+        "title": "Remove the empty folders of a deployment when its build is deleted",
+        "state": "merged",
+        "url": "https://github.com/jenkinsci/artifactdeployer-plugin/pull/190",
+        "createdAt": "2026-12-18T01:30:08.000Z",
+        "closedAt": "2026-12-18T01:40:37.000Z",
+        "mergedAt": "2026-12-18T01:40:37.000Z",
+        "resolutionMs": 629000,
+        "labels": [
+          "chore",
+          "bug"
+        ],
+        "role": "author"
+      },
+      {
+        "type": "issue",
+        "repo": "artifactdeployer-plugin",
+        "number": 174,
+        "title": "[JENKINS-58211] ArtifactDeployer fails with java.lang.NoClassDefFoundError: Could not initialize class org.jruby.ext.posix.Linux64HeapFileStat",
+        "state": "closed",
+        "url": "https://github.com/jenkinsci/artifactdeployer-plugin/issues/174",
+        "createdAt": "2019-06-26T14:09:26.000Z",
+        "closedAt": "2026-12-17T04:20:32.000Z",
+        "mergedAt": null,
+        "resolutionMs": 235923066000,
+        "labels": [
+          "imported-jira-issue",
+          "component:artifactdeployer-plugin",
+          "priority:major",
+          "resolution:unresolved"
+        ],
+        "role": "participant"
+      },
+      {
+        "type": "issue",
+        "repo": "artifactdeployer-plugin",
+        "number": 178,
+        "title": "[JENKINS-67699] artifactoryDeployer plugin in Jenkins 2.319.2 fails with java 'does not provide enough names' errors",
+        "state": "closed",
+        "url": "https://github.com/jenkinsci/artifactdeployer-plugin/issues/178",
+        "createdAt": "2022-01-28T18:03:43.000Z",
+        "closedAt": "2026-12-17T04:03:01.000Z",
+        "mergedAt": null,
+        "resolutionMs": 154087158000,
+        "labels": [
+          "imported-jira-issue",
+          "component:artifactdeployer-plugin",
+          "priority:minor",
+          "resolution:unresolved"
+        ],
+        "role": "participant"
+      },
+      {
+        "type": "pr",
+        "repo": "artifactdeployer-plugin",
+        "number": 183,
+        "title": "Add an integration test that deploys on the controller and on an agent",
+        "state": "merged",
+        "url": "https://github.com/jenkinsci/artifactdeployer-plugin/pull/183",
+        "createdAt": "2026-12-17T03:53:22.000Z",
+        "closedAt": "2026-12-17T04:03:00.000Z",
+        "mergedAt": "2026-12-17T04:03:00.000Z",
+        "resolutionMs": 578000,
+        "labels": [
+          "java",
+          "bug"
+        ],
+        "role": "author"
+      }
+    ]
+  },
+  "activity": {
+    "totalLastYear": 1985,
+    "calendar": [
+      {
+        "date": "2025-12-14",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2025-12-15",
+        "count": 7,
+        "level": 1
+      },
+      {
+        "date": "2025-12-16",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2025-12-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2025-12-18",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2025-12-19",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2025-12-20",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2025-12-21",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2025-12-22",
+        "count": 22,
+        "level": 1
+      },
+      {
+        "date": "2025-12-23",
+        "count": 15,
+        "level": 1
+      },
+      {
+        "date": "2025-12-24",
+        "count": 9,
+        "level": 1
+      },
+      {
+        "date": "2025-12-25",
+        "count": 22,
+        "level": 1
+      },
+      {
+        "date": "2025-12-26",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2025-12-27",
+        "count": 40,
+        "level": 1
+      },
+      {
+        "date": "2025-12-28",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2025-12-29",
+        "count": 50,
+        "level": 2
+      },
+      {
+        "date": "2025-12-30",
+        "count": 48,
+        "level": 2
+      },
+      {
+        "date": "2025-12-31",
+        "count": 81,
+        "level": 2
+      },
+      {
+        "date": "2026-01-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-02",
+        "count": 12,
+        "level": 1
+      },
+      {
+        "date": "2026-01-03",
+        "count": 22,
+        "level": 1
+      },
+      {
+        "date": "2026-01-04",
+        "count": 14,
+        "level": 1
+      },
+      {
+        "date": "2026-01-05",
+        "count": 12,
+        "level": 1
+      },
+      {
+        "date": "2026-01-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-07",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-08",
+        "count": 22,
+        "level": 1
+      },
+      {
+        "date": "2026-01-09",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-10",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-11",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-12",
+        "count": 5,
+        "level": 1
+      },
+      {
+        "date": "2026-01-13",
+        "count": 6,
+        "level": 1
+      },
+      {
+        "date": "2026-01-14",
+        "count": 45,
+        "level": 2
+      },
+      {
+        "date": "2026-01-15",
+        "count": 30,
+        "level": 1
+      },
+      {
+        "date": "2026-01-16",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-18",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-19",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-01-20",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-22",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-23",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-24",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-25",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-26",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-27",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-28",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-29",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-30",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-01-31",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-02",
+        "count": 5,
+        "level": 1
+      },
+      {
+        "date": "2026-02-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-04",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-07",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-08",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-09",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-10",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-02-11",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-12",
+        "count": 5,
+        "level": 1
+      },
+      {
+        "date": "2026-02-13",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-02-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-16",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-02-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-18",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-19",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-20",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-22",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-23",
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2026-02-24",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-25",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-26",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-02-27",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-02-28",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-04",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-07",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-08",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-09",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-10",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-11",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-12",
+        "count": 7,
+        "level": 1
+      },
+      {
+        "date": "2026-03-13",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-16",
+        "count": 5,
+        "level": 1
+      },
+      {
+        "date": "2026-03-17",
+        "count": 28,
+        "level": 1
+      },
+      {
+        "date": "2026-03-18",
+        "count": 28,
+        "level": 1
+      },
+      {
+        "date": "2026-03-19",
+        "count": 14,
+        "level": 1
+      },
+      {
+        "date": "2026-03-20",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-22",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-23",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-24",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-25",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-26",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-27",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-28",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-29",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-30",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-03-31",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-04-01",
+        "count": 10,
+        "level": 1
+      },
+      {
+        "date": "2026-04-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-04",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-07",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-04-08",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-09",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-10",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-04-11",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-12",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-13",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-15",
+        "count": 13,
+        "level": 1
+      },
+      {
+        "date": "2026-04-16",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-04-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-18",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-19",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-20",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-22",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-23",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-04-24",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-25",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-26",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-27",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-28",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-29",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-30",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-04",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-07",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-05-08",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-09",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-10",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-11",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-12",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-13",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-16",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-18",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-19",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-20",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-22",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-23",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-24",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-25",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-26",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-27",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-28",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-29",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-30",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-31",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-04",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-07",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-08",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-09",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-10",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-11",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-12",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-06-13",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-15",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-06-16",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-17",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-06-18",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-19",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-20",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-22",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-23",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-24",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-25",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-26",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-27",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-28",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-29",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-30",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-03",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-07-04",
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2026-07-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-07",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-08",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-09",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-10",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-11",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-12",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-13",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-15",
+        "count": 12,
+        "level": 1
+      },
+      {
+        "date": "2026-07-16",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-07-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-18",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-19",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-20",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-22",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-23",
+        "count": 9,
+        "level": 1
+      },
+      {
+        "date": "2026-07-24",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-07-25",
+        "count": 13,
+        "level": 1
+      },
+      {
+        "date": "2026-07-26",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-27",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-28",
+        "count": 7,
+        "level": 1
+      },
+      {
+        "date": "2026-07-29",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-07-30",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-31",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-01",
+        "count": 6,
+        "level": 1
+      },
+      {
+        "date": "2026-08-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-04",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-07",
+        "count": 5,
+        "level": 1
+      },
+      {
+        "date": "2026-08-08",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-09",
+        "count": 36,
+        "level": 1
+      },
+      {
+        "date": "2026-08-10",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-08-11",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-12",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-13",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-16",
+        "count": 8,
+        "level": 1
+      },
+      {
+        "date": "2026-08-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-18",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-19",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-08-20",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-22",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-08-23",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-24",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-25",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-26",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-27",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-28",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-29",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-30",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-08-31",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-09-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-04",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-07",
+        "count": 5,
+        "level": 1
+      },
+      {
+        "date": "2026-09-08",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-09",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-10",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-09-11",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-12",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-13",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-09-14",
+        "count": 7,
+        "level": 1
+      },
+      {
+        "date": "2026-09-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-16",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-09-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-18",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-19",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-20",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-09-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-22",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-09-23",
+        "count": 5,
+        "level": 1
+      },
+      {
+        "date": "2026-09-24",
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2026-09-25",
+        "count": 14,
+        "level": 1
+      },
+      {
+        "date": "2026-09-26",
+        "count": 10,
+        "level": 1
+      },
+      {
+        "date": "2026-09-27",
+        "count": 6,
+        "level": 1
+      },
+      {
+        "date": "2026-09-28",
+        "count": 6,
+        "level": 1
+      },
+      {
+        "date": "2026-09-29",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-09-30",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-02",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-10-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-04",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-06",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-10-07",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-08",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-09",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-10",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-11",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-12",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-10-13",
+        "count": 8,
+        "level": 1
+      },
+      {
+        "date": "2026-10-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-16",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-18",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-19",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-20",
+        "count": 10,
+        "level": 1
+      },
+      {
+        "date": "2026-10-21",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-10-22",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-23",
+        "count": 8,
+        "level": 1
+      },
+      {
+        "date": "2026-10-24",
+        "count": 12,
+        "level": 1
+      },
+      {
+        "date": "2026-10-25",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-26",
+        "count": 129,
+        "level": 4
+      },
+      {
+        "date": "2026-10-27",
+        "count": 16,
+        "level": 1
+      },
+      {
+        "date": "2026-10-28",
+        "count": 143,
+        "level": 4
+      },
+      {
+        "date": "2026-10-29",
+        "count": 28,
+        "level": 1
+      },
+      {
+        "date": "2026-10-30",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-31",
+        "count": 6,
+        "level": 1
+      },
+      {
+        "date": "2026-11-01",
+        "count": 38,
+        "level": 1
+      },
+      {
+        "date": "2026-11-02",
+        "count": 85,
+        "level": 2
+      },
+      {
+        "date": "2026-11-03",
+        "count": 62,
+        "level": 2
+      },
+      {
+        "date": "2026-11-04",
+        "count": 10,
+        "level": 1
+      },
+      {
+        "date": "2026-11-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-07",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-08",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-11-09",
+        "count": 13,
+        "level": 1
+      },
+      {
+        "date": "2026-11-10",
+        "count": 87,
+        "level": 3
+      },
+      {
+        "date": "2026-11-11",
+        "count": 25,
+        "level": 1
+      },
+      {
+        "date": "2026-11-12",
+        "count": 21,
+        "level": 1
+      },
+      {
+        "date": "2026-11-13",
+        "count": 41,
+        "level": 1
+      },
+      {
+        "date": "2026-11-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-15",
+        "count": 31,
+        "level": 1
+      },
+      {
+        "date": "2026-11-16",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-18",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-11-19",
+        "count": 22,
+        "level": 1
+      },
+      {
+        "date": "2026-11-20",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-21",
+        "count": 5,
+        "level": 1
+      },
+      {
+        "date": "2026-11-22",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-23",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-24",
+        "count": 7,
+        "level": 1
+      },
+      {
+        "date": "2026-11-25",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-26",
+        "count": 10,
+        "level": 1
+      },
+      {
+        "date": "2026-11-27",
+        "count": 17,
+        "level": 1
+      },
+      {
+        "date": "2026-11-28",
+        "count": 12,
+        "level": 1
+      },
+      {
+        "date": "2026-11-29",
+        "count": 6,
+        "level": 1
+      },
+      {
+        "date": "2026-11-30",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-01",
+        "count": 41,
+        "level": 1
+      },
+      {
+        "date": "2026-12-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-03",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-12-04",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-05",
+        "count": 10,
+        "level": 1
+      },
+      {
+        "date": "2026-12-06",
+        "count": 64,
+        "level": 2
+      },
+      {
+        "date": "2026-12-07",
+        "count": 10,
+        "level": 1
+      },
+      {
+        "date": "2026-12-08",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-09",
+        "count": 171,
+        "level": 4
+      },
+      {
+        "date": "2026-12-10",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-12-11",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-12",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-13",
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2026-12-14",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-12-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-16",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-17",
+        "count": 7,
+        "level": 1
+      },
+      {
+        "date": "2026-12-18",
+        "count": 7,
+        "level": 1
+      }
+    ],
+    "commits": [
+      {
+        "repo": "jenkins-infra/repository-permissions-updater",
+        "sha": "15a1b3c",
+        "message": "add: Other developer in Chuck Norris plugin (#5545)",
+        "url": "https://github.com/jenkins-infra/repository-permissions-updater/commit/15a1b3cec6ba149e1b75870f9e3f45642fff113c",
+        "date": "2026-12-18T11:29:04.000Z"
+      },
+      {
+        "repo": "jenkinsci/artifactdeployer-plugin",
+        "sha": "f495358",
+        "message": "Share the remote artifact deletion between the build step and the post-build action (#197)",
+        "url": "https://github.com/jenkinsci/artifactdeployer-plugin/commit/f4953589d28aa52faba7ac9622369b0a51c7dd9f",
+        "date": "2026-12-18T10:07:19.000Z"
+      },
+      {
+        "repo": "jenkinsci/artifactdeployer-plugin",
+        "sha": "9e70191",
+        "message": "Delete the remote artifacts of a build even when the deployment is wrapped (#191)",
+        "url": "https://github.com/jenkinsci/artifactdeployer-plugin/commit/9e701916fb97367e20cc59d6170db66c5a347701",
+        "date": "2026-12-18T03:47:14.000Z"
+      },
+      {
+        "repo": "jenkinsci/artifactdeployer-plugin",
+        "sha": "3124e5d",
+        "message": "Remove the empty folders of a deployment when its build is deleted (#190)",
+        "url": "https://github.com/jenkinsci/artifactdeployer-plugin/commit/3124e5de075cc870dbab192d1243ea4210eaad75",
+        "date": "2026-12-18T01:40:36.000Z"
+      },
+      {
+        "repo": "jenkinsci/artifactdeployer-plugin",
+        "sha": "4e077f0",
+        "message": "Add an integration test that deploys on the controller and on an agent (#183)",
+        "url": "https://github.com/jenkinsci/artifactdeployer-plugin/commit/4e077f084dbab640baa5009088686f0d5294d58c",
+        "date": "2026-12-17T04:02:59.000Z"
+      },
+      {
+        "repo": "igorcardos0/igorcardos0.github.io",
+        "sha": "5291b35",
+        "message": "feat: add Harbor VTS case study and feature it on the home page",
+        "url": "https://github.com/igorcardos0/igorcardos0.github.io/commit/5291b354ba767fd6514d551120585c71ba77a686",
+        "date": "2026-12-11T00:24:05.000Z"
+      },
+      {
+        "repo": "igorcardos0/harbor-vts",
+        "sha": "414ceae",
+        "message": "docs: add deploy guide, stack list, security policy, contributing guide and docs index",
+        "url": "https://github.com/igorcardos0/harbor-vts/commit/414ceae08ae2f49ec87e7711161a94d128cb9f93",
+        "date": "2026-12-10T02:48:08.000Z"
+      },
+      {
+        "repo": "igorcardos0/harbor-vts",
+        "sha": "d8e2cd2",
+        "message": "docs: point the live demo to the hosted front end with guest access",
+        "url": "https://github.com/igorcardos0/harbor-vts/commit/d8e2cd2dcc6567ce10073a0df0dd1364cd8422fd",
+        "date": "2026-12-09T23:59:10.000Z"
+      },
+      {
+        "repo": "igorcardos0/harbor-vts",
+        "sha": "71c0d0e",
+        "message": "feat(infra): redirect the root to the hosted front end when FRONT_URL is set",
+        "url": "https://github.com/igorcardos0/harbor-vts/commit/71c0d0ee0f0a9469dbec0d09b36c5946500ae26e",
+        "date": "2026-12-09T23:55:38.000Z"
+      },
+      {
+        "repo": "igorcardos0/harbor-vts",
+        "sha": "5276aab",
+        "message": "feat: add one-click read-only guest access for visitors",
+        "url": "https://github.com/igorcardos0/harbor-vts/commit/5276aabd8d4c163850e18f99f6015d8d7ef4a139",
+        "date": "2026-12-09T23:09:47.000Z"
+      },
+      {
+        "repo": "igorcardos0/harbor-vts",
+        "sha": "bf2f309",
+        "message": "feat(web): allow hosting the front end apart from the API (VITE_API_URL) and add the Vercel config",
+        "url": "https://github.com/igorcardos0/harbor-vts/commit/bf2f3092a6c1dc968dadc2bed2ca8d630214922a",
+        "date": "2026-12-09T23:05:21.000Z"
+      },
+      {
+        "repo": "igorcardos0/harbor-vts",
+        "sha": "40e13f2",
+        "message": "test(web): read the scenario vessel position from the API instead of the map viewport",
+        "url": "https://github.com/igorcardos0/harbor-vts/commit/40e13f23c73a43ce9ca6c3a18a19ecd671da4b40",
+        "date": "2026-12-09T22:43:42.000Z"
+      },
+      {
+        "repo": "igorcardos0/harbor-vts",
+        "sha": "4a1ea74",
+        "message": "docs: refresh the demo GIF with routes along the real estuary and credit the map data",
+        "url": "https://github.com/igorcardos0/harbor-vts/commit/4a1ea74e8a89989ee795f5bddcb3a642b308394f",
+        "date": "2026-12-09T22:37:41.000Z"
+      },
+      {
+        "repo": "igorcardos0/harbor-vts",
+        "sha": "34f065a",
+        "message": "fix(ingestor): route simulated vessels along the real estuary and test that none sails on land",
+        "url": "https://github.com/igorcardos0/harbor-vts/commit/34f065ac964553ff63003a25d71f64afe326ddd4",
+        "date": "2026-12-09T22:29:10.000Z"
+      },
+      {
+        "repo": "igorcardos0/harbor-vts",
+        "sha": "ca3fa4a",
+        "message": "feat(api): allow SEED_ROLES=none and hide the demo accounts when none are seeded",
+        "url": "https://github.com/igorcardos0/harbor-vts/commit/ca3fa4a9508e960aea26e29ab00339ac093abc7c",
+        "date": "2026-12-09T22:14:58.000Z"
+      },
+      {
+        "repo": "igorcardos0/harbor-vts",
+        "sha": "44f0a80",
+        "message": "feat(api): add a create_user command that asks for the password on the terminal",
+        "url": "https://github.com/igorcardos0/harbor-vts/commit/44f0a80401153033a50c3cbc14e82c0c8f4e93c6",
+        "date": "2026-12-09T22:12:51.000Z"
+      },
+      {
+        "repo": "igorcardos0/harbor-vts",
+        "sha": "0077c19",
+        "message": "docs: add the live demo link and record the deploy decision",
+        "url": "https://github.com/igorcardos0/harbor-vts/commit/0077c1912ec317415c34e95dd6fcd5dc98334a59",
+        "date": "2026-12-09T22:07:29.000Z"
+      },
+      {
+        "repo": "igorcardos0/harbor-vts",
+        "sha": "ff63933",
+        "message": "feat(web): show the seeded demo password on the login screen of public builds",
+        "url": "https://github.com/igorcardos0/harbor-vts/commit/ff63933b9062929958f6a805f1b3d72f0ffe46ff",
+        "date": "2026-12-09T22:04:13.000Z"
+      },
+      {
+        "repo": "igorcardos0/harbor-vts",
+        "sha": "dadac7b",
+        "message": "test(web): cover zone_entry alert from a zone placed on a simulated route",
+        "url": "https://github.com/igorcardos0/harbor-vts/commit/dadac7b5fdea94d088b8ffb4f0c6056c5b15409c",
+        "date": "2026-12-09T21:32:50.000Z"
+      },
+      {
+        "repo": "igorcardos0/harbor-vts",
+        "sha": "8f573b8",
+        "message": "docs: record why the websocket parse stays on the main thread",
+        "url": "https://github.com/igorcardos0/harbor-vts/commit/8f573b8d3680f17dd63cdc0daff2de46f65e8c59",
+        "date": "2026-12-09T21:23:39.000Z"
+      },
+      {
+        "repo": "igorcardos0/harbor-vts",
+        "sha": "8ad6ae1",
+        "message": "feat(infra): add production-like compose stack and make prod-up",
+        "url": "https://github.com/igorcardos0/harbor-vts/commit/8ad6ae14f48054451bf5e477aa3f25fedd078755",
+        "date": "2026-12-09T21:17:22.000Z"
+      },
+      {
+        "repo": "igorcardos0/harbor-vts",
+        "sha": "6fd57fb",
+        "message": "feat(web): list only the seeded demo accounts in public builds",
+        "url": "https://github.com/igorcardos0/harbor-vts/commit/6fd57fbb1561bd961d416ea99760abd9b8eb128d",
+        "date": "2026-12-09T21:17:22.000Z"
+      },
+      {
+        "repo": "igorcardos0/harbor-vts",
+        "sha": "cb18533",
+        "message": "feat(infra): add multi-stage production images and a Caddy front for the web app",
+        "url": "https://github.com/igorcardos0/harbor-vts/commit/cb185337795d7812d098bac80fc1685493197764",
+        "date": "2026-12-09T21:17:22.000Z"
+      },
+      {
+        "repo": "igorcardos0/harbor-vts",
+        "sha": "82471fc",
+        "message": "docs: add a demo GIF of the live map, alerts and playback",
+        "url": "https://github.com/igorcardos0/harbor-vts/commit/82471fca8a334a19d4fc4b7dbe3c4316729c5eaa",
+        "date": "2026-12-09T21:11:55.000Z"
+      },
+      {
+        "repo": "igorcardos0/harbor-vts",
+        "sha": "73ac935",
+        "message": "fix(web): fly to a located vessel once, not every time the map is shown again",
+        "url": "https://github.com/igorcardos0/harbor-vts/commit/73ac9355dfc5da4e3d624d69279521a655292515",
+        "date": "2026-12-09T21:11:55.000Z"
+      },
+      {
+        "repo": "igorcardos0/harbor-vts",
+        "sha": "cde200b",
+        "message": "docs: tidy the performance intro",
+        "url": "https://github.com/igorcardos0/harbor-vts/commit/cde200b1d0f420b85b99e453bdbddf5ffcd90e6b",
+        "date": "2026-12-09T20:43:54.000Z"
+      },
+      {
+        "repo": "igorcardos0/harbor-vts",
+        "sha": "0899214",
+        "message": "test(perf): add k6 websocket load test and record the results",
+        "url": "https://github.com/igorcardos0/harbor-vts/commit/08992148c9937c833944f1ff33c2ba6662c4a050",
+        "date": "2026-12-09T20:43:50.000Z"
+      },
+      {
+        "repo": "igorcardos0/harbor-vts",
+        "sha": "c3fa9ef",
+        "message": "perf(api): push only opened and closed alerts over the websocket",
+        "url": "https://github.com/igorcardos0/harbor-vts/commit/c3fa9effa73279fdf9b19cc03acf76a3faa94082",
+        "date": "2026-12-09T20:41:55.000Z"
+      },
+      {
+        "repo": "igorcardos0/harbor-vts",
+        "sha": "8d1a7a4",
+        "message": "test(web): add Playwright end-to-end suite against the real stack",
+        "url": "https://github.com/igorcardos0/harbor-vts/commit/8d1a7a414ebf01fe8c09d96776bc0dc7dec84989",
+        "date": "2026-12-09T20:35:54.000Z"
+      },
+      {
+        "repo": "igorcardos0/harbor-vts",
+        "sha": "63100b5",
+        "message": "fix(web): accept 204 No Content responses so deleting a zone updates the list",
+        "url": "https://github.com/igorcardos0/harbor-vts/commit/63100b5dce77c4605f644b6a9e8c0898b46627c9",
+        "date": "2026-12-09T20:35:37.000Z"
+      }
+    ]
+  }
+}

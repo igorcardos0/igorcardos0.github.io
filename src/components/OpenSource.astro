@@ -1,0 +1,160 @@
+---
+import { loadGithubData, formatDuration, formatDate, repoLabel, activityDate } from '../lib/github-data';
+import { content, ui, intlLocale, type Lang } from '../i18n';
+import Icon from './Icon.astro';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = ui(lang);
+const { jenkins } = content(lang);
+const fmt = (iso: string) => formatDate(iso, lang);
+
+const data = loadGithubData();
+const { counts, items, repos } = data.jenkins;
+const now = Date.now();
+const FEED_FIRST = 4; // visible before "Ver +"
+const COMMITS_FIRST = 3;
+
+const stateLabel = (i: (typeof items)[number]) =>
+  i.state === 'merged' ? t.state.merged : i.state === 'open' ? (i.type === 'pr' ? t.state.openPr : t.state.openIssue) : i.type === 'pr' ? t.state.closedPr : t.state.closedIssue;
+
+const counters = (['prsOpened', 'prsMerged', 'issuesClosed', 'reviews'] as const).map((key) => ({ key, label: t.counters[key] }));
+
+// Contribution heatmap: one column per week, Sunday on top.
+const cal = data.activity.calendar;
+const CELL = 11, STEP = 14, TOP = 18, LEFT = 28;
+const firstDow = cal.length ? new Date(cal[0].date + 'T12:00:00Z').getUTCDay() : 0;
+const cells = cal.map((d, i) => {
+  const idx = i + firstDow;
+  return { ...d, x: LEFT + Math.floor(idx / 7) * STEP, y: TOP + (idx % 7) * STEP };
+});
+const weeks = cal.length ? Math.ceil((cal.length + firstDow) / 7) : 0;
+const months: { x: number; label: string }[] = [];
+const monthFmt = new Intl.DateTimeFormat(intlLocale(lang), { month: 'short', timeZone: 'UTC' });
+let lastMonth = -1;
+for (const c of cells) {
+  const m = new Date(c.date + 'T12:00:00Z').getUTCMonth();
+  if (m !== lastMonth && c.y === TOP) {
+    months.push({ x: c.x, label: monthFmt.format(new Date(c.date + 'T12:00:00Z')).replace('.', '') });
+    lastMonth = m;
+  }
+}
+const svgW = LEFT + weeks * STEP;
+const svgH = TOP + 7 * STEP;
+const commits = data.activity.commits.slice(0, 10);
+const ext = { rel: 'noopener noreferrer', target: '_blank' };
+---
+<section class="oss" id="open-source" aria-labelledby="oss-title">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="label">02 · Open source</span>
+      <h2 id="oss-title">{jenkins.title}</h2>
+      <p>{jenkins.subtitle} {jenkins.line}</p>
+    </div>
+
+    <div class="oss-grid">
+      <span class="label">{t.pluginsStack}</span>
+      <div class="reveal">
+        <ul class="chips" aria-label={t.jenkinsTech}>
+          {jenkins.javaTech.map((x) => <li class="chip java">{x}</li>)}
+          {jenkins.tech.map((x) => <li class="chip">{x}</li>)}
+        </ul>
+        <p class="plugins">
+          {jenkins.plugins.map((p) => (
+            <a href={p.href} {...ext}>jenkinsci/{p.name}<span class="sr-only">{t.newTab}</span><Icon name="arrow" /></a>
+          ))}
+          <a href={`https://github.com/pulls?q=author%3A${data.login}+org%3Ajenkinsci`} {...ext}>{t.allPrs}<span class="sr-only">{t.onGitHub}{t.newTab}</span><Icon name="arrow" /></a>
+        </p>
+      </div>
+    </div>
+
+    <div class="oss-grid">
+      <span class="label">{t.live}</span>
+      <div class="reveal">
+        <dl class="counters">
+          {counters.map((c) => (
+            <div class="counter">
+              <dt>{c.label}</dt>
+              <dd class="n">{counts.total[c.key]}</dd>
+            </div>
+          ))}
+        </dl>
+        <p class="updated">
+          {t.updated} <time datetime={data.generatedAt} data-ago>{fmt(data.generatedAt)}</time>{data.source === 'seed' && t.seed}.
+          {' '}{t.issuesNote}
+        </p>
+      </div>
+    </div>
+
+    <div class="oss-grid">
+      <span class="label">{t.recent}</span>
+      <div class="reveal">
+        {repos.length > 1 && (
+          <div class="feed-tools" role="group" aria-label={t.filterPlugin} data-feed-filters hidden>
+            <button class="filter" type="button" aria-pressed="true" data-repo="">{t.all}</button>
+            {repos.map((r) => <button class="filter" type="button" aria-pressed="false" data-repo={r}>{repoLabel(r)}</button>)}
+          </div>
+        )}
+        <ol class="feed" id="feed-list" data-feed data-page={FEED_FIRST}>
+          {items.map((i) => (
+            <li data-repo={i.repo}>
+              <span class="kind">
+                <span>{i.type === 'pr' ? 'PR' : 'Issue'}</span>
+                <span class={`state ${i.state}`}>{stateLabel(i)}</span>
+              </span>
+              <div>
+                <p class="title"><a href={i.url} {...ext}>{i.title}<span class="sr-only">{t.newTab}</span></a></p>
+                <p class="sub">
+                  {repoLabel(i.repo)} · <a href={i.url} {...ext}>#{i.number}</a> · {t.role[i.role]} · {t.openedOn(i.type === 'pr')} <time datetime={i.createdAt}>{fmt(i.createdAt)}</time>
+                </p>
+              </div>
+              <p class="res">
+                {i.resolutionMs != null ? (
+                  <><strong>{formatDuration(i.resolutionMs, lang)}</strong>{i.state === 'merged' ? t.toMerge : t.toClose} · <time datetime={activityDate(i)}>{fmt(activityDate(i))}</time></>
+                ) : (
+                  <><strong>{formatDuration(now - new Date(i.createdAt).getTime(), lang)}</strong>{t.stillOpen}</>
+                )}
+              </p>
+            </li>
+          ))}
+        </ol>
+        {items.length > FEED_FIRST && <p class="more"><button class="btn see-more" type="button" data-feed-more aria-controls="feed-list" aria-expanded="false" hidden>{t.seeMore}</button></p>}
+      </div>
+    </div>
+
+    <div class="oss-grid">
+      <span class="label">{t.githubActivity}</span>
+      <div class="reveal">
+        <h3>{t.contributions(data.activity.totalLastYear.toLocaleString(intlLocale(lang)))}</h3>
+        {cells.length > 0 && (
+          <div class="heatmap-wrap">
+            <svg class="heatmap" viewBox={`0 0 ${svgW} ${svgH}`} role="img" aria-label={t.heatmapLabel(data.activity.totalLastYear)}>
+              {months.map((m) => <text x={m.x} y="10">{m.label}</text>)}
+              <text x="0" y={TOP + 1 * STEP + 9}>{t.days[0]}</text>
+              <text x="0" y={TOP + 3 * STEP + 9}>{t.days[1]}</text>
+              <text x="0" y={TOP + 5 * STEP + 9}>{t.days[2]}</text>
+              {cells.map((c) => (
+                <rect x={c.x} y={c.y} width={CELL} height={CELL} rx="2" class={`l${c.level}`}><title>{t.countOn(c.count, c.date)}</title></rect>
+              ))}
+            </svg>
+          </div>
+        )}
+        <p class="legend" aria-hidden="true">{t.less} <i style="background:#1b2128"></i><i style="background:#5a2c14"></i><i style="background:#8f3d10"></i><i style="background:#c24c0d"></i><i style="background:#f2702c"></i> {t.more}</p>
+        {commits.length > 0 && (
+          <ol class="commits" id="commit-list" aria-label={t.recentCommits} data-collapse={COMMITS_FIRST}>
+            {commits.map((c) => (
+              <li>
+                <div>
+                  <span class="repo">{c.repo}</span><br />
+                  <a href={c.url} {...ext}>{c.message}<span class="sr-only">{t.newTab}</span></a>
+                </div>
+                <time datetime={c.date}>{fmt(c.date)}</time>
+              </li>
+            ))}
+          </ol>
+        )}
+        {commits.length > COMMITS_FIRST && <p class="more"><button class="btn see-more" type="button" data-collapse-toggle="commit-list" aria-controls="commit-list" aria-expanded="false" hidden>{t.seeMore}</button></p>}
+      </div>
+    </div>
+  </div>
+</section>

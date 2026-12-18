@@ -1,0 +1,62 @@
+---
+import type { Project } from '../data/profile';
+import images from '../data/images.json';
+import Icon from './Icon.astro';
+import { ui, type Lang } from '../i18n';
+
+interface Props { project: Project; eager?: boolean; lang: Lang }
+const { project, eager = false, lang } = Astro.props;
+const t = ui(lang);
+const img = (key: string) => (images as Record<string, { src: string; width: number; height: number }>)[key];
+const shots = project.shots.filter((s) => img(s.key));
+const extAttrs = (href: string) => (href.startsWith('http') ? { rel: 'noopener noreferrer', target: '_blank' } : {});
+const dialogId = `detalhes-${project.slug}`;
+---
+<article class="project" data-tags={project.tags.join('|')} id={`projeto-${project.slug}`} aria-labelledby={`t-${project.slug}`}>
+  <button class="banner" type="button" data-open={dialogId} commandfor={dialogId} command="show-modal" data-slides={shots.length > 1 ? '' : undefined}>
+    <span class="sr-only">{t.detailsOf} {project.name}</span>
+    {shots.map((s, i) => (
+      <img src={img(s.key).src} width={img(s.key).width} height={img(s.key).height} alt=""
+        class:list={['slide', { on: i === 0 }]}
+        loading={eager && i === 0 ? 'eager' : 'lazy'} decoding="async" fetchpriority={eager && i === 0 ? 'high' : undefined} />
+    ))}
+    <span class="banner-cta" aria-hidden="true">{t.details}<Icon name="arrow" /></span>
+    {shots.length > 1 && (
+      <span class="dots" aria-hidden="true">{shots.map((_, i) => <i class:list={{ on: i === 0 }}></i>)}</span>
+    )}
+  </button>
+  <div class="project-body">
+    <h3 id={`t-${project.slug}`}>{project.name}{project.status && <span class="status">{project.status}</span>}</h3>
+    <p class="summary teaser">{project.summary}</p>
+    <p class="card-foot">
+      <button class="btn small" type="button" data-open={dialogId} commandfor={dialogId} command="show-modal">{t.details}</button>
+      <span class="card-tags mono">{project.tags.map((x) => t.tags[x] ?? x).join(' · ')}</span>
+    </p>
+  </div>
+
+  <dialog class="project-dialog" id={dialogId} aria-labelledby={`d-${project.slug}`}>
+    <div class="dialog-inner">
+      <header class="dialog-head">
+        <h3 id={`d-${project.slug}`}>{project.name}{project.status && <span class="status">{project.status}</span>}</h3>
+        <form method="dialog"><button class="arrow close" aria-label={t.close}>×</button></form>
+      </header>
+      {shots.length > 0 && (
+        <div class="gallery" tabindex="0" role="group" aria-label={`${t.screensOf} ${project.name}`}>
+          {shots.map((s) => (
+            <img src={img(s.key).src} width={img(s.key).width} height={img(s.key).height} alt={s.alt} loading="lazy" decoding="async" />
+          ))}
+        </div>
+      )}
+      <p class="summary">{project.summary}</p>
+      <ul class="bullets">{project.bullets.map((b) => <li>{b}</li>)}</ul>
+      <ul class="chips" aria-label={t.tech}>{project.tech.map((x) => <li class="chip">{x}</li>)}</ul>
+      <p class="links">
+        {project.links.map((l, i) => (
+          <a class:list={['btn', { primary: i === 0 }]} href={l.href} {...extAttrs(l.href)}>
+            {l.label}<span class="sr-only"> {t.of} {project.name}{t.newTab}</span><Icon name="arrow" />
+          </a>
+        ))}
+      </p>
+    </div>
+  </dialog>
+</article>

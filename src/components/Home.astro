@@ -1,0 +1,231 @@
+---
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
+import Layout from '../layouts/Layout.astro';
+import Icon from './Icon.astro';
+import ProjectCard from './ProjectCard.astro';
+import OpenSource from './OpenSource.astro';
+import { content, ui, homePath, type Lang } from '../i18n';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = ui(lang);
+const { person, projects, tags, experience, stack, academic, certificates, certificationsUrl, languages } = content(lang);
+const other: Lang = lang === 'pt' ? 'en' : 'pt';
+
+const ext = { rel: 'noopener noreferrer', target: '_blank' };
+const hasResume = existsSync(join(process.cwd(), 'public', person.resume.replace(/^\//, '')));
+const nav = Object.entries(t.nav);
+const CEFR = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+---
+<Layout title={t.title} description={t.description} lang={lang}>
+  <header class="nav">
+    <nav class="wrap" aria-label={t.navLabel}>
+      <a class="nav-brand" href="#topo">Igor Cardoso<span>.</span></a>
+      <ul>{nav.map(([id, label]) => <li><a href={`#${id}`} data-spy={id}>{label}</a></li>)}</ul>
+      <a class="lang-switch" href={homePath[other]} hreflang={other === 'pt' ? 'pt-BR' : 'en'} data-set-lang={other} aria-label={t.switchLabel}>
+        <span aria-hidden="true" class:list={{ on: lang === 'pt' }}>PT</span><span aria-hidden="true" class:list={{ on: lang === 'en' }}>EN</span>
+      </a>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="topo" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          {person.available && <p class="badge">{t.available}</p>}
+          <h1 id="hero-title">{person.shortName}</h1>
+          <p class="role">{person.role}</p>
+          <p class="tagline">{person.tagline}</p>
+          <p class="meta">{person.location}</p>
+          <p class="actions">
+            <a class="btn primary" href={person.github} {...ext}><Icon name="github" />GitHub<span class="sr-only">{t.newTab}</span></a>
+            <a class="btn" href={person.linkedin} {...ext}><Icon name="linkedin" />LinkedIn<span class="sr-only">{t.newTab}</span></a>
+            {hasResume && <a class="btn accent" href={person.resume} download={t.resumeFile}><Icon name="download" />{t.resume}</a>}
+          </p>
+        </div>
+        <figure class="hero-photo">
+          <img src={person.photo} width="460" height="460" alt={t.photoAlt} fetchpriority="high" decoding="async" />
+        </figure>
+      </div>
+    </section>
+
+    <section id="projetos" aria-labelledby="proj-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="label">01 · {t.projects}</span>
+          <h2 id="proj-title">{t.projects}</h2>
+          <p>{t.projectsIntro}</p>
+        </div>
+        <div class="carousel" data-carousel>
+          <div class="carousel-bar">
+            <div class="filters" role="group" aria-label={t.filterLabel} data-project-filters hidden>
+              <button class="filter" type="button" aria-pressed="true" data-tag="">{t.all}</button>
+              {tags.map((x) => <button class="filter" type="button" aria-pressed="false" data-tag={x}>{t.tags[x] ?? x}</button>)}
+            </div>
+            <div class="carousel-nav" data-carousel-nav hidden>
+              <span class="carousel-count mono" data-carousel-count aria-live="polite"></span>
+              <button class="arrow prev" type="button" data-prev aria-label={t.prev}><Icon name="chevron" /></button>
+              <button class="arrow" type="button" data-next aria-label={t.next}><Icon name="chevron" /></button>
+            </div>
+          </div>
+          <div class="track" data-track role="region" aria-label={t.projectList} tabindex="0">
+            {projects.map((p, i) => <ProjectCard project={p} eager={i === 0} lang={lang} />)}
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <OpenSource lang={lang} />
+
+    <section id="experiencia" aria-labelledby="exp-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="label">03 · {t.experience}</span>
+          <h2 id="exp-title">{t.experience}</h2>
+        </div>
+        <ol class="timeline">
+          {experience.map((e) => (
+            <li class="reveal">
+              <p class="when"><time datetime={e.start}>{e.period.split(' – ')[0]}</time> – <time datetime={e.end}>{e.period.split(' – ')[1]}</time></p>
+              <div class="what">
+                <h3>{e.role}</h3>
+                <p class="company">{e.company}</p>
+                <p class="summary">{e.summary}</p>
+                <div class:list={['exp-groups', { multi: e.groups.length > 1 }]}>
+                  {e.groups.map((g) => (
+                    <div class="exp-group">
+                      {g.title && <h4>{g.title}</h4>}
+                      <ul class="bullets">{g.items.map((b) => <li>{b}</li>)}</ul>
+                    </div>
+                  ))}
+                </div>
+                <ul class="chips" aria-label={t.tech}>{e.tech.map((x) => <li class="chip">{x}</li>)}</ul>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+
+    <section id="stack" aria-labelledby="stack-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="label">04 · Stack</span>
+          <h2 id="stack-title">Stack</h2>
+          <p>{t.stackIntro}</p>
+        </div>
+        <div class="stack reveal" style={`--principal: '${t.principal}'`}>
+          {stack.map((g) => (
+            <div class:list={['stack-group', { primary: g.primary, wide: g.wide }]}>
+              <h3>{g.title}</h3>
+              <ul class="chips">{g.items.map((x) => <li class:list={['chip', { hl: g.highlight?.includes(x) }]}>{x}</li>)}</ul>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section id="formacao" aria-labelledby="edu-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="label">05 · {t.education}</span>
+          <h2 id="edu-title">{t.education}</h2>
+        </div>
+
+        <div class="edu-block reveal">
+          <h3 class="edu-kicker">{t.academic}</h3>
+          <ul class="edu">
+            {academic.map((e) => (
+              <li>
+                <div>
+                  <h4>{e.title}</h4>
+                  <p class="org">{e.org}</p>
+                </div>
+                {e.date && <span class="date">{e.date}</span>}
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div class="edu-block reveal">
+          <h3 class="edu-kicker">{t.certificates}</h3>
+          <ul class="certs">
+            {certificates.map((e) => (
+              <li class="cert">
+                <div class="cert-head">
+                  <h4>{e.title}</h4>
+                  {e.date && <span class="date">{e.date}</span>}
+                </div>
+                <p class="org">{e.org}</p>
+                {e.learned && (
+                  <>
+                    <p class="cert-label">{t.learned}</p>
+                    <ul class="bullets">{e.learned.map((l) => <li>{l}</li>)}</ul>
+                  </>
+                )}
+                {e.href && <p class="cert-link"><a href={e.href} {...ext}>{t.credential}<span class="sr-only"> {t.of} {e.title}{t.newTab}</span><Icon name="arrow" /></a></p>}
+              </li>
+            ))}
+          </ul>
+          <p class="edu-more"><a class="btn" href={certificationsUrl} {...ext}>{t.allCerts}<span class="sr-only">{t.onLinkedIn}{t.newTab}</span><Icon name="arrow" /></a></p>
+        </div>
+
+        <div class="edu-block reveal">
+          <h3 class="edu-kicker">{t.languages}</h3>
+          <ul class="langs">
+            {languages.map((l) => (
+              <li class:list={['lang', { native: !l.cefr }]}>
+                <div class="cert-head">
+                  <h4>{l.name}</h4>
+                  <span class="lang-level">{l.cefr ? `${l.cefr} → ${l.next}` : l.level}</span>
+                </div>
+                {l.cefr ? (
+                  <>
+                    <p class="org">{l.level}</p>
+                    <ol class="cefr" aria-label={t.cefrLabel(l.cefr, l.next!)}>
+                      {CEFR.map((c, i) => <li class:list={{ done: i <= CEFR.indexOf(l.cefr!), next: c === l.next }}>{c}</li>)}
+                    </ol>
+                    {l.schools && <p class="lang-schools"><span class="cert-label">{t.studying}</span>{l.schools.join(' · ')}</p>}
+                  </>
+                ) : (
+                  <p class="org">{t.native}</p>
+                )}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contato" aria-labelledby="contact-title">
+      <div class="wrap contact-grid">
+        <span class="label">06 · {t.contact}</span>
+        <div class="reveal">
+          <h2 id="contact-title">{t.contact}</h2>
+          <p class="email-row">
+            <a class="email" href={`mailto:${person.email}`}>{person.email}</a>
+            <button class="btn" type="button" data-copy={person.email} hidden><Icon name="copy" />{t.copy}</button>
+            <span class="copy-status" role="status" aria-live="polite"></span>
+          </p>
+          <p class="actions">
+            <a class="btn" href={person.linkedin} {...ext}><Icon name="linkedin" />linkedin.com/in/igor-s-cardoso<span class="sr-only">{t.newTab}</span></a>
+            <a class="btn" href={person.github} {...ext}><Icon name="github" />github.com/igorcardos0<span class="sr-only">{t.newTab}</span></a>
+            {hasResume && <a class="btn" href={person.resume} download={t.resumeFile}><Icon name="download" />{t.resume}</a>}
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© {new Date().getFullYear()} {person.shortName}</span>
+    </div>
+  </footer>
+
+  <script>
+    import { initPage } from '../scripts/main';
+    initPage();
+  </script>
+</Layout>

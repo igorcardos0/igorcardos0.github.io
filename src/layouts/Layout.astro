@@ -1,0 +1,73 @@
+---
+import '../styles/global.css';
+import { content, ui, htmlLang, homePath, type Lang } from '../i18n';
+
+interface Props { title: string; description: string; lang: Lang }
+const { title, description, lang } = Astro.props;
+const { person } = content(lang);
+const t = ui(lang);
+const url = person.site + homePath[lang];
+const og = person.site + '/og.png';
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: person.name,
+  jobTitle: lang === 'en' ? 'Software Engineer' : 'Engenheiro de Software',
+  email: `mailto:${person.email}`,
+  url,
+  address: { '@type': 'PostalAddress', addressLocality: 'Indaiatuba', addressRegion: 'SP', addressCountry: 'BR' },
+  sameAs: [person.linkedin, person.github],
+  knowsAbout: ['Node.js', 'NestJS', 'TypeScript', 'Next.js', 'React', 'Java', 'Jenkins', 'PostgreSQL', 'Docker'],
+  knowsLanguage: ['pt-BR', 'en'],
+};
+---
+<!doctype html>
+<html lang={htmlLang[lang]}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {lang === 'pt' && (
+      // Visitors whose browser is not in Portuguese go to /en/, unless they picked a language with the PT/EN switch.
+      <script is:inline>
+        (function () {
+          try {
+            var pref = localStorage.getItem('lang');
+            var list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'pt'];
+            var wantsPt = pref ? pref === 'pt' : /^pt\b/i.test(list[0]);
+            if (!wantsPt) location.replace('/en/' + location.hash);
+          } catch (e) {}
+        })();
+      </script>
+    )}
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={url} />
+    <link rel="alternate" hreflang="pt-BR" href={person.site + homePath.pt} />
+    <link rel="alternate" hreflang="en" href={person.site + homePath.en} />
+    <link rel="alternate" hreflang="x-default" href={person.site + homePath.pt} />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f3efe6" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f1318" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="sitemap" href="/sitemap.xml" />
+    <meta property="og:type" content="profile" />
+    <meta property="og:locale" content={lang === 'en' ? 'en_US' : 'pt_BR'} />
+    <meta property="og:locale:alternate" content={lang === 'en' ? 'pt_BR' : 'en_US'} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={url} />
+    <meta property="og:image" content={og} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={title} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+    <script is:inline>document.documentElement.classList.add('js')</script>
+  </head>
+  <body>
+    <a class="skip" href="#conteudo">{t.skip}</a>
+    <slot />
+  </body>
+</html>

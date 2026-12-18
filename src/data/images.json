@@ -1,0 +1,86 @@
+{
+  "harbor-vts/console": {
+    "src": "/projects/harbor-vts/console.webp",
+    "width": 1568,
+    "height": 772,
+    "origin": "repo"
+  },
+  "harbor-vts/alertas": {
+    "src": "/projects/harbor-vts/alertas.webp",
+    "width": 720,
+    "height": 405,
+    "origin": "repo"
+  },
+  "abajur/escritorio-ao-vivo": {
+    "src": "/projects/abajur/escritorio-ao-vivo.webp",
+    "width": 1440,
+    "height": 900,
+    "origin": "repo"
+  },
+  "abajur/replay": {
+    "src": "/projects/abajur/replay.webp",
+    "width": 1440,
+    "height": 900,
+    "origin": "repo"
+  },
+  "abajur/metricas": {
+    "src": "/projects/abajur/metricas.webp",
+    "width": 1425,
+    "height": 1357,
+    "origin": "repo"
+  },
+  "atlas/dashboard": {
+    "src": "/projects/atlas/dashboard.webp",
+    "width": 1585,
+    "height": 992,
+    "origin": "igor"
+  },
+  "donations-dashboard/visao-geral": {
+    "src": "/projects/donations-dashboard/visao-geral.webp",
+    "width": 1600,
+    "height": 1000,
+    "origin": "local"
+  },
+  "donations-dashboard/analise": {
+    "src": "/projects/donations-dashboard/analise.webp",
+    "width": 1600,
+    "height": 1000,
+    "origin": "local"
+  },
+  "faro/crm": {
+    "src": "/projects/faro/crm.webp",
+    "width": 1600,
+    "height": 1000,
+    "origin": "local"
+  },
+  "faro/financeiro": {
+    "src": "/projects/faro/financeiro.webp",
+    "width": 1600,
+    "height": 1000,
+    "origin": "local"
+  },
+  "taskflow/tasks": {
+    "src": "/projects/taskflow/tasks.webp",
+    "width": 1600,
+    "height": 1000,
+    "origin": "local"
+  },
+  "taskflow/dashboard": {
+    "src": "/projects/taskflow/dashboard.webp",
+    "width": 1600,
+    "height": 1000,
+    "origin": "local"
+  },
+  "bitenglish/telas": {
+    "src": "/projects/bitenglish/telas.webp",
+    "width": 1600,
+    "height": 868,
+    "origin": "site-v1"
+  },
+  "bitenglish/mascote": {
+    "src": "/projects/bitenglish/mascote.webp",
+    "width": 1468,
+    "height": 934,
+    "origin": "repo"
+  }
+}
