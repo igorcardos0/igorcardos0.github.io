@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T00:05:22.465Z",
+  "generatedAt": "2026-12-19T11:28:02.649Z",
   "source": "api",
   "login": "igorcardos0",
   "jenkins": {
@@ -9,18 +9,51 @@
     "counts": {
       "last30": {
         "prsOpened": 5,
-        "prsMerged": 4,
-        "issuesClosed": 7,
+        "prsMerged": 5,
+        "issuesClosed": 8,
         "reviews": 0
       },
       "total": {
         "prsOpened": 5,
-        "prsMerged": 4,
-        "issuesClosed": 7,
+        "prsMerged": 5,
+        "issuesClosed": 8,
         "reviews": 0
       }
     },
     "items": [
+      {
+        "type": "issue",
+        "repo": "artifactdeployer-plugin",
+        "number": 193,
+        "title": "Clean up remote files copied by a deployment that failed partway",
+        "state": "closed",
+        "url": "https://github.com/jenkinsci/artifactdeployer-plugin/issues/193",
+        "createdAt": "2026-12-18T04:23:24.000Z",
+        "closedAt": "2026-12-19T06:07:22.000Z",
+        "mergedAt": null,
+        "resolutionMs": 92638000,
+        "labels": [
+          "bug",
+          "backlog"
+        ],
+        "role": "assignee"
+      },
+      {
+        "type": "pr",
+        "repo": "artifactdeployer-plugin",
+        "number": 198,
+        "title": "Record what a failed deployment already copied, to delete it with the build",
+        "state": "merged",
+        "url": "https://github.com/jenkinsci/artifactdeployer-plugin/pull/198",
+        "createdAt": "2026-12-18T09:32:34.000Z",
+        "closedAt": "2026-12-19T06:07:21.000Z",
+        "mergedAt": "2026-12-19T06:07:21.000Z",
+        "resolutionMs": 74087000,
+        "labels": [
+          "bug"
+        ],
+        "role": "author"
+      },
       {
         "type": "issue",
         "repo": "artifactdeployer-plugin",
@@ -71,22 +104,6 @@
         "role": "author"
       },
       {
-        "type": "pr",
-        "repo": "artifactdeployer-plugin",
-        "number": 198,
-        "title": "Record what a failed deployment already copied, to delete it with the build",
-        "state": "open",
-        "url": "https://github.com/jenkinsci/artifactdeployer-plugin/pull/198",
-        "createdAt": "2026-12-18T09:32:34.000Z",
-        "closedAt": null,
-        "mergedAt": null,
-        "resolutionMs": null,
-        "labels": [
-          "bug"
-        ],
-        "role": "author"
-      },
-      {
         "type": "issue",
         "repo": "artifactdeployer-plugin",
         "number": 192,
@@ -102,23 +119,6 @@
           "good first issue"
         ],
         "role": "participant"
-      },
-      {
-        "type": "issue",
-        "repo": "artifactdeployer-plugin",
-        "number": 193,
-        "title": "Clean up remote files copied by a deployment that failed partway",
-        "state": "open",
-        "url": "https://github.com/jenkinsci/artifactdeployer-plugin/issues/193",
-        "createdAt": "2026-12-18T04:23:24.000Z",
-        "closedAt": null,
-        "mergedAt": null,
-        "resolutionMs": null,
-        "labels": [
-          "bug",
-          "backlog"
-        ],
-        "role": "assignee"
       },
       {
         "type": "issue",
@@ -249,7 +249,7 @@
     ]
   },
   "activity": {
-    "totalLastYear": 1991,
+    "totalLastYear": 1992,
     "calendar": [
       {
         "date": "2025-12-14",
@@ -2103,11 +2103,18 @@
       },
       {
         "date": "2026-12-19",
-        "count": 0,
-        "level": 0
+        "count": 1,
+        "level": 1
       }
     ],
     "commits": [
+      {
+        "repo": "jenkinsci/artifactdeployer-plugin",
+        "sha": "85d7fbd",
+        "message": "Record what a failed deployment already copied, to delete it with the build (#198)",
+        "url": "https://github.com/jenkinsci/artifactdeployer-plugin/commit/85d7fbdec885109f285f3e47485cda8cbe45092b",
+        "date": "2026-12-19T06:07:20.000Z"
+      },
       {
         "repo": "igorcardos0/igorcardos0",
         "sha": "c5962c9",
@@ -2310,13 +2317,6 @@
         "message": "feat(infra): add multi-stage production images and a Caddy front for the web app",
         "url": "https://github.com/igorcardos0/harbor-vts/commit/cb185337795d7812d098bac80fc1685493197764",
         "date": "2026-12-09T21:17:22.000Z"
-      },
-      {
-        "repo": "igorcardos0/harbor-vts",
-        "sha": "82471fc",
-        "message": "docs: add a demo GIF of the live map, alerts and playback",
-        "url": "https://github.com/igorcardos0/harbor-vts/commit/82471fca8a334a19d4fc4b7dbe3c4316729c5eaa",
-        "date": "2026-12-09T21:11:55.000Z"
       }
     ]
   }
