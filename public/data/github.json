@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T15:02:55.479Z",
+  "generatedAt": "2026-12-23T18:17:02.939Z",
   "source": "api",
   "login": "igorcardos0",
   "jenkins": {
@@ -9,19 +9,84 @@
     ],
     "counts": {
       "last30": {
-        "prsOpened": 5,
+        "prsOpened": 8,
         "prsMerged": 5,
         "issuesClosed": 8,
         "reviews": 0
       },
       "total": {
-        "prsOpened": 5,
+        "prsOpened": 8,
         "prsMerged": 5,
         "issuesClosed": 8,
         "reviews": 0
       }
     },
     "items": [
+      {
+        "type": "pr",
+        "repo": "artifactdeployer-plugin",
+        "number": 222,
+        "title": "Fix remote location at the root of the file system",
+        "state": "open",
+        "url": "https://github.com/jenkinsci/artifactdeployer-plugin/pull/222",
+        "createdAt": "2026-12-23T18:03:25.000Z",
+        "closedAt": null,
+        "mergedAt": null,
+        "resolutionMs": null,
+        "labels": [
+          "bug"
+        ],
+        "role": "author"
+      },
+      {
+        "type": "pr",
+        "repo": "chucknorris-plugin",
+        "number": 363,
+        "title": "Let folders add or replace custom facts",
+        "state": "open",
+        "url": "https://github.com/jenkinsci/chucknorris-plugin/pull/363",
+        "createdAt": "2026-12-23T16:24:05.000Z",
+        "closedAt": null,
+        "mergedAt": null,
+        "resolutionMs": null,
+        "labels": [
+          "enhancement"
+        ],
+        "role": "author"
+      },
+      {
+        "type": "pr",
+        "repo": "artifactdeployer-plugin",
+        "number": 220,
+        "title": "Check the deployment before cleaning up the remote directory",
+        "state": "open",
+        "url": "https://github.com/jenkinsci/artifactdeployer-plugin/pull/220",
+        "createdAt": "2026-12-23T16:03:50.000Z",
+        "closedAt": null,
+        "mergedAt": null,
+        "resolutionMs": null,
+        "labels": [
+          "bug"
+        ],
+        "role": "author"
+      },
+      {
+        "type": "issue",
+        "repo": "artifactdeployer-plugin",
+        "number": 200,
+        "title": "Clean-up empties the remote directory before the deployment is checked",
+        "state": "open",
+        "url": "https://github.com/jenkinsci/artifactdeployer-plugin/issues/200",
+        "createdAt": "2026-12-22T08:49:30.000Z",
+        "closedAt": null,
+        "mergedAt": null,
+        "resolutionMs": null,
+        "labels": [
+          "bug",
+          "priority:major"
+        ],
+        "role": "assignee"
+      },
       {
         "type": "issue",
         "repo": "artifactdeployer-plugin",
@@ -124,6 +189,23 @@
       {
         "type": "issue",
         "repo": "chucknorris-plugin",
+        "number": 354,
+        "title": "Let folders add or override custom facts",
+        "state": "open",
+        "url": "https://github.com/jenkinsci/chucknorris-plugin/issues/354",
+        "createdAt": "2026-12-18T04:21:38.000Z",
+        "closedAt": null,
+        "mergedAt": null,
+        "resolutionMs": null,
+        "labels": [
+          "enhancement",
+          "backlog"
+        ],
+        "role": "assignee"
+      },
+      {
+        "type": "issue",
+        "repo": "chucknorris-plugin",
         "number": 348,
         "title": "Translate the success and failure fact sets into all supported languages",
         "state": "open",
@@ -136,7 +218,7 @@
           "enhancement",
           "backlog"
         ],
-        "role": "participant"
+        "role": "assignee"
       },
       {
         "type": "issue",
@@ -267,7 +349,7 @@
     ]
   },
   "activity": {
-    "totalLastYear": 1983,
+    "totalLastYear": 1986,
     "calendar": [
       {
         "date": "2025-12-21",
@@ -2106,7 +2188,7 @@
       },
       {
         "date": "2026-12-23",
-        "count": 1,
+        "count": 4,
         "level": 1
       }
     ],
