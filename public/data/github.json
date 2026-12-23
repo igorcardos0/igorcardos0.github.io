@@ -1,10 +1,11 @@
 {
-  "generatedAt": "2026-12-23T13:56:16.707Z",
+  "generatedAt": "2026-12-23T15:02:55.479Z",
   "source": "api",
   "login": "igorcardos0",
   "jenkins": {
     "repos": [
-      "artifactdeployer-plugin"
+      "artifactdeployer-plugin",
+      "chucknorris-plugin"
     ],
     "counts": {
       "last30": {
@@ -117,6 +118,23 @@
         "labels": [
           "documentation",
           "good first issue"
+        ],
+        "role": "participant"
+      },
+      {
+        "type": "issue",
+        "repo": "chucknorris-plugin",
+        "number": 348,
+        "title": "Translate the success and failure fact sets into all supported languages",
+        "state": "open",
+        "url": "https://github.com/jenkinsci/chucknorris-plugin/issues/348",
+        "createdAt": "2026-12-18T04:21:24.000Z",
+        "closedAt": null,
+        "mergedAt": null,
+        "resolutionMs": null,
+        "labels": [
+          "enhancement",
+          "backlog"
         ],
         "role": "participant"
       },
