@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T01:08:31.302Z",
+  "generatedAt": "2026-12-24T07:41:03.545Z",
   "source": "api",
   "login": "igorcardos0",
   "jenkins": {
@@ -10,18 +10,51 @@
     "counts": {
       "last30": {
         "prsOpened": 8,
-        "prsMerged": 6,
-        "issuesClosed": 8,
+        "prsMerged": 7,
+        "issuesClosed": 9,
         "reviews": 0
       },
       "total": {
         "prsOpened": 8,
-        "prsMerged": 6,
-        "issuesClosed": 8,
+        "prsMerged": 7,
+        "issuesClosed": 9,
         "reviews": 0
       }
     },
     "items": [
+      {
+        "type": "issue",
+        "repo": "chucknorris-plugin",
+        "number": 354,
+        "title": "Let folders add or override custom facts",
+        "state": "closed",
+        "url": "https://github.com/jenkinsci/chucknorris-plugin/issues/354",
+        "createdAt": "2026-12-18T04:21:38.000Z",
+        "closedAt": "2026-12-24T02:28:48.000Z",
+        "mergedAt": null,
+        "resolutionMs": 511630000,
+        "labels": [
+          "enhancement",
+          "backlog"
+        ],
+        "role": "assignee"
+      },
+      {
+        "type": "pr",
+        "repo": "chucknorris-plugin",
+        "number": 363,
+        "title": "Let folders add or replace custom facts",
+        "state": "merged",
+        "url": "https://github.com/jenkinsci/chucknorris-plugin/pull/363",
+        "createdAt": "2026-12-23T16:24:05.000Z",
+        "closedAt": "2026-12-24T02:28:47.000Z",
+        "mergedAt": "2026-12-24T02:28:47.000Z",
+        "resolutionMs": 36282000,
+        "labels": [
+          "enhancement"
+        ],
+        "role": "author"
+      },
       {
         "type": "pr",
         "repo": "artifactdeployer-plugin",
@@ -35,22 +68,6 @@
         "resolutionMs": 13241000,
         "labels": [
           "bug"
-        ],
-        "role": "author"
-      },
-      {
-        "type": "pr",
-        "repo": "chucknorris-plugin",
-        "number": 363,
-        "title": "Let folders add or replace custom facts",
-        "state": "open",
-        "url": "https://github.com/jenkinsci/chucknorris-plugin/pull/363",
-        "createdAt": "2026-12-23T16:24:05.000Z",
-        "closedAt": null,
-        "mergedAt": null,
-        "resolutionMs": null,
-        "labels": [
-          "enhancement"
         ],
         "role": "author"
       },
@@ -185,23 +202,6 @@
           "good first issue"
         ],
         "role": "participant"
-      },
-      {
-        "type": "issue",
-        "repo": "chucknorris-plugin",
-        "number": 354,
-        "title": "Let folders add or override custom facts",
-        "state": "open",
-        "url": "https://github.com/jenkinsci/chucknorris-plugin/issues/354",
-        "createdAt": "2026-12-18T04:21:38.000Z",
-        "closedAt": null,
-        "mergedAt": null,
-        "resolutionMs": null,
-        "labels": [
-          "enhancement",
-          "backlog"
-        ],
-        "role": "assignee"
       },
       {
         "type": "issue",
@@ -349,7 +349,7 @@
     ]
   },
   "activity": {
-    "totalLastYear": 1987,
+    "totalLastYear": 1988,
     "calendar": [
       {
         "date": "2025-12-21",
@@ -2188,7 +2188,7 @@
       },
       {
         "date": "2026-12-23",
-        "count": 5,
+        "count": 6,
         "level": 1
       },
       {
@@ -2198,6 +2198,13 @@
       }
     ],
     "commits": [
+      {
+        "repo": "jenkinsci/chucknorris-plugin",
+        "sha": "6ef44af",
+        "message": "Let folders add or replace custom facts (#363)",
+        "url": "https://github.com/jenkinsci/chucknorris-plugin/commit/6ef44af917fc55c19de117b7072b54c95c5b61b0",
+        "date": "2026-12-24T02:28:46.000Z"
+      },
       {
         "repo": "jenkinsci/artifactdeployer-plugin",
         "sha": "2916bb9",
@@ -2400,13 +2407,6 @@
         "message": "docs: record why the websocket parse stays on the main thread",
         "url": "https://github.com/igorcardos0/harbor-vts/commit/8f573b8d3680f17dd63cdc0daff2de46f65e8c59",
         "date": "2026-12-09T21:23:39.000Z"
-      },
-      {
-        "repo": "igorcardos0/harbor-vts",
-        "sha": "8ad6ae1",
-        "message": "feat(infra): add production-like compose stack and make prod-up",
-        "url": "https://github.com/igorcardos0/harbor-vts/commit/8ad6ae14f48054451bf5e477aa3f25fedd078755",
-        "date": "2026-12-09T21:17:22.000Z"
       }
     ]
   }
