@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T18:17:02.939Z",
+  "generatedAt": "2026-12-24T01:08:31.302Z",
   "source": "api",
   "login": "igorcardos0",
   "jenkins": {
@@ -10,13 +10,13 @@
     "counts": {
       "last30": {
         "prsOpened": 8,
-        "prsMerged": 5,
+        "prsMerged": 6,
         "issuesClosed": 8,
         "reviews": 0
       },
       "total": {
         "prsOpened": 8,
-        "prsMerged": 5,
+        "prsMerged": 6,
         "issuesClosed": 8,
         "reviews": 0
       }
@@ -27,12 +27,12 @@
         "repo": "artifactdeployer-plugin",
         "number": 222,
         "title": "Fix remote location at the root of the file system",
-        "state": "open",
+        "state": "merged",
         "url": "https://github.com/jenkinsci/artifactdeployer-plugin/pull/222",
         "createdAt": "2026-12-23T18:03:25.000Z",
-        "closedAt": null,
-        "mergedAt": null,
-        "resolutionMs": null,
+        "closedAt": "2026-12-23T21:44:06.000Z",
+        "mergedAt": "2026-12-23T21:44:06.000Z",
+        "resolutionMs": 13241000,
         "labels": [
           "bug"
         ],
@@ -349,7 +349,7 @@
     ]
   },
   "activity": {
-    "totalLastYear": 1986,
+    "totalLastYear": 1987,
     "calendar": [
       {
         "date": "2025-12-21",
@@ -2188,11 +2188,23 @@
       },
       {
         "date": "2026-12-23",
-        "count": 4,
+        "count": 5,
         "level": 1
+      },
+      {
+        "date": "2026-12-24",
+        "count": 0,
+        "level": 0
       }
     ],
     "commits": [
+      {
+        "repo": "jenkinsci/artifactdeployer-plugin",
+        "sha": "2916bb9",
+        "message": "Treat the root of the file system as a remote location, and cover folders made for files (#222)",
+        "url": "https://github.com/jenkinsci/artifactdeployer-plugin/commit/2916bb9561fe9bc170f169d74ab9678da85ebc22",
+        "date": "2026-12-23T21:44:06.000Z"
+      },
       {
         "repo": "igorcardos0/igorcardos0.github.io",
         "sha": "ae8f268",
@@ -2394,13 +2406,6 @@
         "sha": "8ad6ae1",
         "message": "feat(infra): add production-like compose stack and make prod-up",
         "url": "https://github.com/igorcardos0/harbor-vts/commit/8ad6ae14f48054451bf5e477aa3f25fedd078755",
-        "date": "2026-12-09T21:17:22.000Z"
-      },
-      {
-        "repo": "igorcardos0/harbor-vts",
-        "sha": "6fd57fb",
-        "message": "feat(web): list only the seeded demo accounts in public builds",
-        "url": "https://github.com/igorcardos0/harbor-vts/commit/6fd57fbb1561bd961d416ea99760abd9b8eb128d",
         "date": "2026-12-09T21:17:22.000Z"
       }
     ]
