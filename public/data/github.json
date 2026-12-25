@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T07:41:03.545Z",
+  "generatedAt": "2026-12-25T01:03:27.627Z",
   "source": "api",
   "login": "igorcardos0",
   "jenkins": {
@@ -10,18 +10,51 @@
     "counts": {
       "last30": {
         "prsOpened": 8,
-        "prsMerged": 7,
-        "issuesClosed": 9,
+        "prsMerged": 8,
+        "issuesClosed": 10,
         "reviews": 0
       },
       "total": {
         "prsOpened": 8,
-        "prsMerged": 7,
-        "issuesClosed": 9,
+        "prsMerged": 8,
+        "issuesClosed": 10,
         "reviews": 0
       }
     },
     "items": [
+      {
+        "type": "issue",
+        "repo": "artifactdeployer-plugin",
+        "number": 200,
+        "title": "Clean-up empties the remote directory before the deployment is checked",
+        "state": "closed",
+        "url": "https://github.com/jenkinsci/artifactdeployer-plugin/issues/200",
+        "createdAt": "2026-12-22T08:49:30.000Z",
+        "closedAt": "2026-12-24T21:32:34.000Z",
+        "mergedAt": null,
+        "resolutionMs": 218584000,
+        "labels": [
+          "bug",
+          "priority:major"
+        ],
+        "role": "assignee"
+      },
+      {
+        "type": "pr",
+        "repo": "artifactdeployer-plugin",
+        "number": 220,
+        "title": "Check the deployment before cleaning up the remote directory",
+        "state": "merged",
+        "url": "https://github.com/jenkinsci/artifactdeployer-plugin/pull/220",
+        "createdAt": "2026-12-23T16:03:50.000Z",
+        "closedAt": "2026-12-24T21:32:33.000Z",
+        "mergedAt": "2026-12-24T21:32:33.000Z",
+        "resolutionMs": 106123000,
+        "labels": [
+          "bug"
+        ],
+        "role": "author"
+      },
       {
         "type": "issue",
         "repo": "chucknorris-plugin",
@@ -70,39 +103,6 @@
           "bug"
         ],
         "role": "author"
-      },
-      {
-        "type": "pr",
-        "repo": "artifactdeployer-plugin",
-        "number": 220,
-        "title": "Check the deployment before cleaning up the remote directory",
-        "state": "open",
-        "url": "https://github.com/jenkinsci/artifactdeployer-plugin/pull/220",
-        "createdAt": "2026-12-23T16:03:50.000Z",
-        "closedAt": null,
-        "mergedAt": null,
-        "resolutionMs": null,
-        "labels": [
-          "bug"
-        ],
-        "role": "author"
-      },
-      {
-        "type": "issue",
-        "repo": "artifactdeployer-plugin",
-        "number": 200,
-        "title": "Clean-up empties the remote directory before the deployment is checked",
-        "state": "open",
-        "url": "https://github.com/jenkinsci/artifactdeployer-plugin/issues/200",
-        "createdAt": "2026-12-22T08:49:30.000Z",
-        "closedAt": null,
-        "mergedAt": null,
-        "resolutionMs": null,
-        "labels": [
-          "bug",
-          "priority:major"
-        ],
-        "role": "assignee"
       },
       {
         "type": "issue",
@@ -349,7 +349,7 @@
     ]
   },
   "activity": {
-    "totalLastYear": 1988,
+    "totalLastYear": 1989,
     "calendar": [
       {
         "date": "2025-12-21",
@@ -2193,11 +2193,23 @@
       },
       {
         "date": "2026-12-24",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-25",
         "count": 0,
         "level": 0
       }
     ],
     "commits": [
+      {
+        "repo": "jenkinsci/artifactdeployer-plugin",
+        "sha": "7d8cb30",
+        "message": "Check the deployment before cleaning up the remote directory (#220)",
+        "url": "https://github.com/jenkinsci/artifactdeployer-plugin/commit/7d8cb301cca8d068071aa27951779f71a927af3a",
+        "date": "2026-12-24T21:32:32.000Z"
+      },
       {
         "repo": "jenkinsci/chucknorris-plugin",
         "sha": "6ef44af",
@@ -2400,13 +2412,6 @@
         "message": "test(web): cover zone_entry alert from a zone placed on a simulated route",
         "url": "https://github.com/igorcardos0/harbor-vts/commit/dadac7b5fdea94d088b8ffb4f0c6056c5b15409c",
         "date": "2026-12-09T21:32:50.000Z"
-      },
-      {
-        "repo": "igorcardos0/harbor-vts",
-        "sha": "8f573b8",
-        "message": "docs: record why the websocket parse stays on the main thread",
-        "url": "https://github.com/igorcardos0/harbor-vts/commit/8f573b8d3680f17dd63cdc0daff2de46f65e8c59",
-        "date": "2026-12-09T21:23:39.000Z"
       }
     ]
   }
